@@ -1,0 +1,240 @@
+{
+  "_doc": "Quests/bosses that grant a passive skill point in poe2, one row per point. flag is the QuestFlag that flips when the point is actually granted; the final-step checklist ticks a row off that flag. Derived from the QuestStaticRewards dat rows carrying the number_of_broken_faces stat (poe2's internal name for a passive point), act+label filled from route.json where a step already advances on the same flag, else guessed from the flag name. act 0 = not placed yet. Labels are display only - edit freely, the flag is what matters.",
+  "points": [
+    {
+      "act": 1,
+      "label": "kill The Bloated Miller",
+      "flag": "MillerDefeated"
+    },
+    {
+      "act": 2,
+      "label": "Defeat Jamanra",
+      "flag": "OpenTheDesertGatesKilledBoss"
+    },
+    {
+      "act": 2,
+      "label": "Perennial King Slain",
+      "flag": "A2PerennialKingSlain"
+    },
+    {
+      "act": 3,
+      "label": "Kill Blackjaw, the Remnant (Requires Small Soul Core)",
+      "flag": "SoulCoreConsumableUsed"
+    },
+    {
+      "act": 3,
+      "label": "kill Doryani, Royal Thaumaturge",
+      "flag": "DoryaniDefeated"
+    },
+    {
+      "act": 3,
+      "label": "kill Ignagduk, the Bog Witch (+30 Spirit)",
+      "flag": "SpiritDraught2Used"
+    },
+    {
+      "act": 4,
+      "label": "b Twilight Order Boss Killed",
+      "flag": "G4_8BTwilightOrderBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Beat Tavakai AGAIN",
+      "flag": "Act4BossDefeated"
+    },
+    {
+      "act": 4,
+      "label": "Captain Roth Boss Killed",
+      "flag": "G4_2_2CaptainRothBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Fight Yama the White (low life pool - easy stun)",
+      "flag": "G4_4_2YamaKilled"
+    },
+    {
+      "act": 4,
+      "label": "Goblin Giant Boss Killed",
+      "flag": "G4_1_2GoblinGiantBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Great White One Killed",
+      "flag": "G4_3_1GreatWhiteOneKilled"
+    },
+    {
+      "act": 4,
+      "label": "kill Benedictus",
+      "flag": "G4_10TwilightOverseerBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Prisoner Boss Killed",
+      "flag": "G4_5_2PrisonerBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Scourge Killed",
+      "flag": "G4_7ScourgeKilled"
+    },
+    {
+      "act": 4,
+      "label": "Siren Boss Killed",
+      "flag": "G4_3_2SirenBossKilled"
+    },
+    {
+      "act": 4,
+      "label": "Turn in Blank Greater Rune",
+      "flag": "GreaterRuneBlankQuestUsed"
+    },
+    {
+      "act": 0,
+      "label": "Balbala Skill Gem Picked Up",
+      "flag": "BalbalaSkillGemPickedUp"
+    },
+    {
+      "act": 0,
+      "label": "Bitter Guy Husband Defeated",
+      "flag": "BitterGuyHusbandDefeated"
+    },
+    {
+      "act": 0,
+      "label": "Bitter Guy Uncut Support Gem Acquired",
+      "flag": "BitterGuyUncutSupportGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Bitter Guy Wife Defeated",
+      "flag": "BitterGuyWifeDefeated"
+    },
+    {
+      "act": 0,
+      "label": "Chimeral Wetlands Boss Gem Acquired",
+      "flag": "ChimeralWetlandsBossGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Crone Drop Used",
+      "flag": "CroneDropUsed"
+    },
+    {
+      "act": 0,
+      "label": "Crowbell Skill Book Used",
+      "flag": "CrowbellSkillBookUsed"
+    },
+    {
+      "act": 0,
+      "label": "Essence Of The Water God Used",
+      "flag": "EssenceOfTheWaterGodUsed"
+    },
+    {
+      "act": 0,
+      "label": "Eye Of The Titan Used",
+      "flag": "EyeOfTheTitanUsed"
+    },
+    {
+      "act": 0,
+      "label": "Foundry Boss Gem Picked Up",
+      "flag": "FoundryBossGemPickedUp"
+    },
+    {
+      "act": 0,
+      "label": "Giant Skeleton Snake Boss Gem Picked Up",
+      "flag": "GiantSkeletonSnakeBossGemPickedUp"
+    },
+    {
+      "act": 0,
+      "label": "Grim Tangle Boss Support Gem Acquired",
+      "flag": "GrimTangleBossSupportGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Ice Tusks Skill Book Used",
+      "flag": "IceTusksSkillBookUsed"
+    },
+    {
+      "act": 0,
+      "label": "Iron Count Killed",
+      "flag": "IronCountKilled"
+    },
+    {
+      "act": 0,
+      "label": "Kaazuli Gem Acquired",
+      "flag": "KaazuliGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Machinarium Boss Gem Acquired",
+      "flag": "MachinariumBossGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Manor Gargoyle Used",
+      "flag": "ManorGargoyleUsed"
+    },
+    {
+      "act": 0,
+      "label": "Mastodon Tusks Unavailable",
+      "flag": "MastodonTusksUnavailable"
+    },
+    {
+      "act": 0,
+      "label": "Mud Burrower Quest Defeated Mud Burrower",
+      "flag": "MudBurrowerQuestDefeatedMudBurrower"
+    },
+    {
+      "act": 0,
+      "label": "Ogham Village Executioner Support Gem Picked Up",
+      "flag": "OghamVillageExecutionerSupportGemPickedUp"
+    },
+    {
+      "act": 0,
+      "label": "Old Forest Boss Support Gem Acquired",
+      "flag": "OldForestBossSupportGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Quadrilla Boss Skill Book Used",
+      "flag": "QuadrillaBossSkillBookUsed"
+    },
+    {
+      "act": 0,
+      "label": "Queen Of Filth Defeated",
+      "flag": "QueenOfFilthDefeated"
+    },
+    {
+      "act": 0,
+      "label": "Rathbreaker Defeated",
+      "flag": "RathbreakerDefeated"
+    },
+    {
+      "act": 0,
+      "label": "Root Edge Boss Gem Acquired",
+      "flag": "RootEdgeBossGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Rust King Uncut Skill Gem Acquired",
+      "flag": "RustKingUncutSkillGemAcquired"
+    },
+    {
+      "act": 0,
+      "label": "Serpent Clan Caster Boss Drop Used",
+      "flag": "SerpentClanCasterBossDropUsed"
+    },
+    {
+      "act": 0,
+      "label": "Spirit Draught1 Used",
+      "flag": "SpiritDraught1Used"
+    },
+    {
+      "act": 0,
+      "label": "Treasure Vault Hamer Delivered",
+      "flag": "TreasureVaultHamerDelivered"
+    },
+    {
+      "act": 0,
+      "label": "Viper Napuatzi Gem Acquired",
+      "flag": "ViperNapuatziGemAcquired"
+    }
+  ]
+}

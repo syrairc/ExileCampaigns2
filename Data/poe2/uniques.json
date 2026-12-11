@@ -1,0 +1,2012 @@
+[
+ {
+  "name": "Ab Aeterno",
+  "base": "Grand Cuisses",
+  "req": 0
+ },
+ {
+  "name": "Adonia's Ego",
+  "base": "Siphoning Wand",
+  "req": 65
+ },
+ {
+  "name": "Aerisvane's Wings",
+  "base": "Burnished Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Alkem Eira",
+  "base": "Blazon Crest Shield",
+  "req": 0
+ },
+ {
+  "name": "Alpha's Howl",
+  "base": "Armoured Cap",
+  "req": 0
+ },
+ {
+  "name": "Andvarius",
+  "base": "Gold Ring",
+  "req": 0
+ },
+ {
+  "name": "Apep's Supremacy",
+  "base": "Voodoo Focus",
+  "req": 0
+ },
+ {
+  "name": "Apron of Emiran",
+  "base": "Hermit Garb",
+  "req": 0
+ },
+ {
+  "name": "Arvil's Wheel",
+  "base": "Hardwood Targe",
+  "req": 0
+ },
+ {
+  "name": "Ashrend",
+  "base": "Pathfinder Coat",
+  "req": 0
+ },
+ {
+  "name": "Asphyxia's Wrath",
+  "base": "Broadhead Quiver",
+  "req": 0
+ },
+ {
+  "name": "Assailum",
+  "base": "Closed Helm",
+  "req": 0
+ },
+ {
+  "name": "Astramentis",
+  "base": "Stellar Amulet",
+  "req": 0
+ },
+ {
+  "name": "Atsak's Sight",
+  "base": "Veiled Mask",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Acuity",
+  "base": "Moulded Mitts",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Contempt",
+  "base": "Pronged Spear",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Disdain",
+  "base": "Gold Circlet",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Rule",
+  "base": "Reflecting Staff",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Splendour",
+  "base": "Sacrificial Regalia",
+  "req": 0
+ },
+ {
+  "name": "Atziri's Step",
+  "base": "Cinched Boots",
+  "req": 0
+ },
+ {
+  "name": "Aurseize",
+  "base": "Layered Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Beacon of Azis",
+  "base": "Solar Amulet",
+  "req": 0
+ },
+ {
+  "name": "Beetlebite",
+  "base": "Velour Shoes",
+  "req": 0
+ },
+ {
+  "name": "Belly of the Beast",
+  "base": "Explorer Armour",
+  "req": 0
+ },
+ {
+  "name": "Berek's Grip",
+  "base": "Two-Stone Ring",
+  "req": 42
+ },
+ {
+  "name": "Berek's Pass",
+  "base": "Two-Stone Ring",
+  "req": 42
+ },
+ {
+  "name": "Berek's Respite",
+  "base": "Two-Stone Ring",
+  "req": 42
+ },
+ {
+  "name": "Beyond Reach",
+  "base": "Visceral Quiver",
+  "req": 0
+ },
+ {
+  "name": "Bijouborne",
+  "base": "Double Belt",
+  "req": 0
+ },
+ {
+  "name": "Birth of Fury",
+  "base": "Stone Greaves",
+  "req": 0
+ },
+ {
+  "name": "Birthright Buckle",
+  "base": "Wide Belt",
+  "req": 0
+ },
+ {
+  "name": "Bitterbloom",
+  "base": "Feathered Robe",
+  "req": 0
+ },
+ {
+  "name": "Black Sun Crest",
+  "base": "Wrapped Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Blackbraid",
+  "base": "Fur Plate",
+  "req": 0
+ },
+ {
+  "name": "Blackflame",
+  "base": "Amethyst Ring",
+  "req": 0
+ },
+ {
+  "name": "Blackgleam",
+  "base": "Fire Quiver",
+  "req": 0
+ },
+ {
+  "name": "Blackheart",
+  "base": "Iron Ring",
+  "req": 0
+ },
+ {
+  "name": "Blessed Bonds",
+  "base": "Linen Wraps",
+  "req": 56
+ },
+ {
+  "name": "Blistering Bond",
+  "base": "Ruby Ring",
+  "req": 0
+ },
+ {
+  "name": "Blood Price",
+  "base": "Fierce Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Bloodbarrier",
+  "base": "Iron Buckler",
+  "req": 0
+ },
+ {
+  "name": "Blueflame Bracers",
+  "base": "Goldcast Cuffs",
+  "req": 0
+ },
+ {
+  "name": "Bones of Ullr",
+  "base": "Lattice Sandals",
+  "req": 0
+ },
+ {
+  "name": "Brain Rattler",
+  "base": "Studded Greatclub",
+  "req": 0
+ },
+ {
+  "name": "Bramblejack",
+  "base": "Rusted Cuirass",
+  "req": 0
+ },
+ {
+  "name": "Briarpatch",
+  "base": "Laced Boots",
+  "req": 0
+ },
+ {
+  "name": "Briskwrap",
+  "base": "Rhoahide Coat",
+  "req": 0
+ },
+ {
+  "name": "Bristleboar",
+  "base": "Leather Vest",
+  "req": 0
+ },
+ {
+  "name": "Bronzebeard",
+  "base": "Horned Crown",
+  "req": 0
+ },
+ {
+  "name": "Brutus' Lead Sprinkler",
+  "base": "Morning Star",
+  "req": 0
+ },
+ {
+  "name": "Brynhand's Mark",
+  "base": "Wooden Club",
+  "req": 0
+ },
+ {
+  "name": "Bursting Decay",
+  "base": "Unset Ring",
+  "req": 60
+ },
+ {
+  "name": "Bushwhack",
+  "base": "Lizardscale Boots",
+  "req": 0
+ },
+ {
+  "name": "Byrnabas",
+  "base": "Wide Belt",
+  "req": 0
+ },
+ {
+  "name": "Cadiro's Gambit",
+  "base": "Primed Quiver",
+  "req": 66
+ },
+ {
+  "name": "Calgyra's Arc",
+  "base": "Ornate Buckler",
+  "req": 0
+ },
+ {
+  "name": "Call of the Brotherhood",
+  "base": "Topaz Ring",
+  "req": 32
+ },
+ {
+  "name": "Candlemaker",
+  "base": "Sombre Gloves",
+  "req": 0
+ },
+ {
+  "name": "Carnage Heart",
+  "base": "Amber Amulet",
+  "req": 0
+ },
+ {
+  "name": "Carrion Call",
+  "base": "Engraved Focus",
+  "req": 0
+ },
+ {
+  "name": "Cat O' Nine Tails",
+  "base": "Utility Belt",
+  "req": 0
+ },
+ {
+  "name": "Chainsting",
+  "base": "Hunting Spear",
+  "req": 0
+ },
+ {
+  "name": "Chernobog's Pillar",
+  "base": "Blacksteel Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Chober Chaber",
+  "base": "Leaden Greathammer",
+  "req": 0
+ },
+ {
+  "name": "Choir of the Storm",
+  "base": "Jade Amulet",
+  "req": 55
+ },
+ {
+  "name": "Cloak of Defiance",
+  "base": "Havoc Raiment",
+  "req": 0
+ },
+ {
+  "name": "Cloak of Flame",
+  "base": "Silk Robe",
+  "req": 0
+ },
+ {
+  "name": "Coat of Red",
+  "base": "Chain Mail",
+  "req": 0
+ },
+ {
+  "name": "Collapsing Horizon",
+  "base": "Wyrm Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "Constricting Command",
+  "base": "Viper Cap",
+  "req": 0
+ },
+ {
+  "name": "Cornathaum",
+  "base": "Heavy Crown",
+  "req": 0
+ },
+ {
+  "name": "Corona of the Red Sun",
+  "base": "Warrior Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Corpsewade",
+  "base": "Iron Greaves",
+  "req": 0
+ },
+ {
+  "name": "Cospri's Will",
+  "base": "Assassin Garb",
+  "req": 0
+ },
+ {
+  "name": "Couture of Crimson",
+  "base": "Gilded Vestments",
+  "req": 0
+ },
+ {
+  "name": "Coward's Legacy",
+  "base": "Mail Belt",
+  "req": 0
+ },
+ {
+  "name": "Cracklecreep",
+  "base": "Ruby Ring",
+  "req": 0
+ },
+ {
+  "name": "Crest of Ardura",
+  "base": "Jingling Crest Shield",
+  "req": 0
+ },
+ {
+  "name": "Crown of Eyes",
+  "base": "Vermeil Circlet",
+  "req": 0
+ },
+ {
+  "name": "Crown of the Pale King",
+  "base": "Cultist Crown",
+  "req": 0
+ },
+ {
+  "name": "Crown of the Victor",
+  "base": "Iron Crown",
+  "req": 0
+ },
+ {
+  "name": "Crown of Thorns",
+  "base": "Twig Circlet",
+  "req": 0
+ },
+ {
+  "name": "Cursecarver",
+  "base": "Acrid Wand",
+  "req": 0
+ },
+ {
+  "name": "Daevata's Wind",
+  "base": "War Spear",
+  "req": 0
+ },
+ {
+  "name": "Darkness Enthroned",
+  "base": "Fine Belt",
+  "req": 0
+ },
+ {
+  "name": "Darkray Vectors",
+  "base": "Braced Sabatons",
+  "req": 0
+ },
+ {
+  "name": "Death Articulated",
+  "base": "Ornate Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Death Rush",
+  "base": "Emerald Ring",
+  "req": 0
+ },
+ {
+  "name": "Death's Harp",
+  "base": "Dualstring Bow",
+  "req": 0
+ },
+ {
+  "name": "Deathblow",
+  "base": "Doubled Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Deathrattle",
+  "base": "Twig Focus",
+  "req": 0
+ },
+ {
+  "name": "Decree of Acuity",
+  "base": "Ancient Visor",
+  "req": 0
+ },
+ {
+  "name": "Decree of Flight",
+  "base": "Ancient Leggings",
+  "req": 0
+ },
+ {
+  "name": "Decree of Loyalty",
+  "base": "Ancient Mail",
+  "req": 0
+ },
+ {
+  "name": "Defiance of Destiny",
+  "base": "Jade Amulet",
+  "req": 56
+ },
+ {
+  "name": "Deidbell",
+  "base": "Elite Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Demon Stitcher",
+  "base": "Intricate Gloves",
+  "req": 0
+ },
+ {
+  "name": "Dionadair",
+  "base": "Splintered Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Doedre's Damning",
+  "base": "Lazuli Ring",
+  "req": 0
+ },
+ {
+  "name": "Doedre's Tenure",
+  "base": "Stitched Gloves",
+  "req": 0
+ },
+ {
+  "name": "Doomfletch",
+  "base": "Composite Bow",
+  "req": 0
+ },
+ {
+  "name": "Doomgate",
+  "base": "Braced Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Doryani's Prototype",
+  "base": "Scale Mail",
+  "req": 0
+ },
+ {
+  "name": "Double Vision",
+  "base": "Dyad Crossbow",
+  "req": 0
+ },
+ {
+  "name": "Dreadfist",
+  "base": "Bolstered Mitts",
+  "req": 0
+ },
+ {
+  "name": "Dream Fragments",
+  "base": "Sapphire Ring",
+  "req": 0
+ },
+ {
+  "name": "Drillneck",
+  "base": "Penetrating Quiver",
+  "req": 0
+ },
+ {
+  "name": "Duality",
+  "base": "Warding Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "Dunkelhalt",
+  "base": "Leather Buckler",
+  "req": 0
+ },
+ {
+  "name": "Dusk Vigil",
+  "base": "Ashen Staff",
+  "req": 0
+ },
+ {
+  "name": "Dustbloom",
+  "base": "Studded Vest",
+  "req": 0
+ },
+ {
+  "name": "Earthbound",
+  "base": "Voltaic Staff",
+  "req": 0
+ },
+ {
+  "name": "Edyrn's Tusks",
+  "base": "Iron Cuirass",
+  "req": 0
+ },
+ {
+  "name": "Effigy of Cruelty",
+  "base": "Antler Focus",
+  "req": 0
+ },
+ {
+  "name": "Elevore",
+  "base": "Hunter Hood",
+  "req": 0
+ },
+ {
+  "name": "Empire's Grasp",
+  "base": "Titan Mitts",
+  "req": 0
+ },
+ {
+  "name": "Enezun's Charge",
+  "base": "Volatile Wand",
+  "req": 0
+ },
+ {
+  "name": "Enfolding Dawn",
+  "base": "Pilgrim Vestments",
+  "req": 0
+ },
+ {
+  "name": "Erian's Cobble",
+  "base": "Guarded Helm",
+  "req": 0
+ },
+ {
+  "name": "Eshtera's Path",
+  "base": "Ring",
+  "req": 40
+ },
+ {
+  "name": "Essentia Sanguis",
+  "base": "Furtive Wraps",
+  "req": 0
+ },
+ {
+  "name": "Eventide Petals",
+  "base": "Veridical Chain",
+  "req": 55
+ },
+ {
+  "name": "Evergrasping Ring",
+  "base": "Pearl Ring",
+  "req": 0
+ },
+ {
+  "name": "Eye of Chayula",
+  "base": "Gold Amulet",
+  "req": 0
+ },
+ {
+  "name": "Eyes of the Runefather",
+  "base": "Venerable Defender",
+  "req": 0
+ },
+ {
+  "name": "Ezomyte Peak",
+  "base": "Soldier Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Facebreaker",
+  "base": "Stocky Mitts",
+  "req": 0
+ },
+ {
+  "name": "Fairgraves' Curse",
+  "base": "Artillery Bow",
+  "req": 0
+ },
+ {
+  "name": "Feathered Fortress",
+  "base": "Crescent Targe",
+  "req": 0
+ },
+ {
+  "name": "Fireflower",
+  "base": "Solar Amulet",
+  "req": 52
+ },
+ {
+  "name": "Fixation of Yix",
+  "base": "Stellar Amulet",
+  "req": 0
+ },
+ {
+  "name": "Font of Power",
+  "base": "Omen Sceptre",
+  "req": 0
+ },
+ {
+  "name": "Forbidden Gaze",
+  "base": "Chain Tiara",
+  "req": 0
+ },
+ {
+  "name": "Forgotten Warden",
+  "base": "Primal Markings",
+  "req": 0
+ },
+ {
+  "name": "Foxshade",
+  "base": "Quilted Vest",
+  "req": 0
+ },
+ {
+  "name": "Frostbreath",
+  "base": "Slim Mace",
+  "req": 0
+ },
+ {
+  "name": "Gamblesprint",
+  "base": "Embossed Boots",
+  "req": 0
+ },
+ {
+  "name": "Geofri's Sanctuary",
+  "base": "Revered Vestments",
+  "req": 0
+ },
+ {
+  "name": "Ghostmarch",
+  "base": "Threaded Shoes",
+  "req": 0
+ },
+ {
+  "name": "Ghostwrithe",
+  "base": "Tattered Robe",
+  "req": 0
+ },
+ {
+  "name": "Gifts from Above",
+  "base": "Prismatic Ring",
+  "req": 0
+ },
+ {
+  "name": "Glimpse of Chaos",
+  "base": "Tribal Mask",
+  "req": 52
+ },
+ {
+  "name": "Gloamgown",
+  "base": "Elementalist Robe",
+  "req": 0
+ },
+ {
+  "name": "Gloomform",
+  "base": "Waxed Jacket",
+  "req": 0
+ },
+ {
+  "name": "Glowswarm",
+  "base": "Lazuli Ring",
+  "req": 0
+ },
+ {
+  "name": "Goldrim",
+  "base": "Felt Cap",
+  "req": 0
+ },
+ {
+  "name": "Goregirdle",
+  "base": "Plate Belt",
+  "req": 0
+ },
+ {
+  "name": "Gravebind",
+  "base": "Rope Cuffs",
+  "req": 0
+ },
+ {
+  "name": "Greed's Embrace",
+  "base": "Vaal Cuirass",
+  "req": 0
+ },
+ {
+  "name": "Greymake",
+  "base": "Brimmed Helm",
+  "req": 0
+ },
+ {
+  "name": "Grip of Winter",
+  "base": "Firm Bracers",
+  "req": 0
+ },
+ {
+  "name": "Guiding Palm",
+  "base": "Shrine Sceptre",
+  "req": 65
+ },
+ {
+  "name": "Guiding Palm of the Eye",
+  "base": "Shrine Sceptre",
+  "req": 65
+ },
+ {
+  "name": "Guiding Palm of the Heart",
+  "base": "Shrine Sceptre",
+  "req": 65
+ },
+ {
+  "name": "Guiding Palm of the Mind",
+  "base": "Shrine Sceptre",
+  "req": 65
+ },
+ {
+  "name": "Hand of Wisdom and Action",
+  "base": "Variant: Pre 0.2.0",
+  "req": 0
+ },
+ {
+  "name": "Hateforge",
+  "base": "Moulded Mitts",
+  "req": 0
+ },
+ {
+  "name": "Headhunter",
+  "base": "Heavy Belt",
+  "req": 0
+ },
+ {
+  "name": "Heartbound Loop",
+  "base": "Pearl Ring",
+  "req": 0
+ },
+ {
+  "name": "Heatshiver",
+  "base": "Velvet Cap",
+  "req": 0
+ },
+ {
+  "name": "Hinekora's Sight",
+  "base": "Stellar Amulet",
+  "req": 44
+ },
+ {
+  "name": "Hoghunt",
+  "base": "Felled Greatclub",
+  "req": 0
+ },
+ {
+  "name": "Horns of Bynden",
+  "base": "Rusted Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Horror's Flight",
+  "base": "Engraved Bracers",
+  "req": 0
+ },
+ {
+  "name": "Hrimnor's Hymn",
+  "base": "Oak Greathammer",
+  "req": 0
+ },
+ {
+  "name": "Hyrri's Ire",
+  "base": "Armoured Vest",
+  "req": 0
+ },
+ {
+  "name": "Icefang Orbit",
+  "base": "Iron Ring",
+  "req": 36
+ },
+ {
+  "name": "Icetomb",
+  "base": "Mail Vestments",
+  "req": 0
+ },
+ {
+  "name": "Idle Hands",
+  "base": "Sectioned Bracers",
+  "req": 0
+ },
+ {
+  "name": "Idol of Uldurn",
+  "base": "Crimson Amulet",
+  "req": 24
+ },
+ {
+  "name": "Igniferis",
+  "base": "Crimson Amulet",
+  "req": 0
+ },
+ {
+  "name": "Immaculate Adherence",
+  "base": "Solar Amulet",
+  "req": 0
+ },
+ {
+  "name": "Indigon",
+  "base": "Magus Tiara",
+  "req": 0
+ },
+ {
+  "name": "Infernoclasp",
+  "base": "Plate Belt",
+  "req": 0
+ },
+ {
+  "name": "Ingenuity",
+  "base": "Utility Belt",
+  "req": 0
+ },
+ {
+  "name": "Innsmouth",
+  "base": "Shabby Hood",
+  "req": 0
+ },
+ {
+  "name": "Ironbound",
+  "base": "Warden Bow",
+  "req": 0
+ },
+ {
+  "name": "Irongrasp",
+  "base": "Vagabond Armour",
+  "req": 0
+ },
+ {
+  "name": "Ironride",
+  "base": "Visored Helm",
+  "req": 0
+ },
+ {
+  "name": "Jarngreipr",
+  "base": "Ringmail Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Kalandra's Touch",
+  "base": "Ring",
+  "req": 0
+ },
+ {
+  "name": "Kaltenhalt",
+  "base": "Ridged Buckler",
+  "req": 0
+ },
+ {
+  "name": "Kaom's Heart",
+  "base": "Conqueror Plate",
+  "req": 0
+ },
+ {
+  "name": "Keelhaul",
+  "base": "Linen Belt",
+  "req": 0
+ },
+ {
+  "name": "Keeper of the Arc",
+  "base": "Spiritbone Crown",
+  "req": 62
+ },
+ {
+  "name": "Killjoy",
+  "base": "Linen Wraps",
+  "req": 0
+ },
+ {
+  "name": "Kingsguard",
+  "base": "Full Plate",
+  "req": 0
+ },
+ {
+  "name": "Kitoko's Current",
+  "base": "Jewelled Gloves",
+  "req": 0
+ },
+ {
+  "name": "Leer Cast",
+  "base": "Hooded Mask",
+  "req": 0
+ },
+ {
+  "name": "Legionstride",
+  "base": "Rough Greaves",
+  "req": 0
+ },
+ {
+  "name": "Leopold's Applause",
+  "base": "Embroidered Gloves",
+  "req": 0
+ },
+ {
+  "name": "Levinstone",
+  "base": "Topaz Ring",
+  "req": 0
+ },
+ {
+  "name": "Lifesprig",
+  "base": "Attuned Wand",
+  "req": 0
+ },
+ {
+  "name": "Lightning Coil",
+  "base": "Ancestral Mail",
+  "req": 0
+ },
+ {
+  "name": "Ligurium Talisman",
+  "base": "Lapis Amulet",
+  "req": 35
+ },
+ {
+  "name": "Liminal Coil",
+  "base": "Twisted Wand",
+  "req": 0
+ },
+ {
+  "name": "Lioneye's Glare",
+  "base": "Heavy Bow",
+  "req": 0
+ },
+ {
+  "name": "Lochtonial Caress",
+  "base": "Tempered Mitts",
+  "req": 0
+ },
+ {
+  "name": "Luminous Pace",
+  "base": "Straw Sandals",
+  "req": 0
+ },
+ {
+  "name": "Lycosidae",
+  "base": "Rampart Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Mageblood",
+  "base": "Utility Belt",
+  "req": 0
+ },
+ {
+  "name": "Mahuxotl's Machination",
+  "base": "Omen Crest Shield",
+  "req": 48
+ },
+ {
+  "name": "Maligaro's Virtuosity",
+  "base": "Fine Bracers",
+  "req": 0
+ },
+ {
+  "name": "Marohi Erqi",
+  "base": "Totemic Greatclub",
+  "req": 60
+ },
+ {
+  "name": "Mask of the Sanguimancer",
+  "base": "Face Mask",
+  "req": 0
+ },
+ {
+  "name": "Mask of the Stitched Demon",
+  "base": "Feathered Tiara",
+  "req": 0
+ },
+ {
+  "name": "Matsya",
+  "base": "Crescent Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "Meginord's Girdle",
+  "base": "Rawhide Belt",
+  "req": 0
+ },
+ {
+  "name": "Merit of Service",
+  "base": "Pelage Targe",
+  "req": 0
+ },
+ {
+  "name": "Midnight Braid",
+  "base": "Rawhide Belt",
+  "req": 0
+ },
+ {
+  "name": "Mind of the Council",
+  "base": "Death Mask",
+  "req": 0
+ },
+ {
+  "name": "Ming's Heart",
+  "base": "Amethyst Ring",
+  "req": 0
+ },
+ {
+  "name": "Mist Whisper",
+  "base": "Makeshift Crossbow",
+  "req": 0
+ },
+ {
+  "name": "Mjölner",
+  "base": "Torment Club",
+  "req": 0
+ },
+ {
+  "name": "Morior Invictus",
+  "base": "Grand Regalia",
+  "req": 0
+ },
+ {
+  "name": "Murkshaft",
+  "base": "Toxic Quiver",
+  "req": 0
+ },
+ {
+  "name": "Myris Uxor",
+  "base": "Covert Hood",
+  "req": 0
+ },
+ {
+  "name": "Nazir's Judgement",
+  "base": "Steelpoint Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "Nebuloch",
+  "base": "Brigand Mace",
+  "req": 0
+ },
+ {
+  "name": "Necromantle",
+  "base": "Bone Raiment",
+  "req": 0
+ },
+ {
+  "name": "Nightfall",
+  "base": "Fortress Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Nightscale",
+  "base": "Pauascale Gloves",
+  "req": 0
+ },
+ {
+  "name": "Nocturne",
+  "base": "Wooden Buckler",
+  "req": 0
+ },
+ {
+  "name": "Northpaw",
+  "base": "Suede Bracers",
+  "req": 0
+ },
+ {
+  "name": "Oaksworn",
+  "base": "Variant: Pre 0.2.0",
+  "req": 0
+ },
+ {
+  "name": "Obern's Bastion",
+  "base": "Stacked Sabatons",
+  "req": 0
+ },
+ {
+  "name": "Olrovasara",
+  "base": "Torment Club",
+  "req": 0
+ },
+ {
+  "name": "Original Sin",
+  "base": "Amethyst Ring",
+  "req": 0
+ },
+ {
+  "name": "Painter's Servant",
+  "base": "Torn Gloves",
+  "req": 0
+ },
+ {
+  "name": "Palm of the Dreamer",
+  "base": "Shrine Sceptre",
+  "req": 65
+ },
+ {
+  "name": "Pariah's Embrace",
+  "base": "Cloaked Mail",
+  "req": 0
+ },
+ {
+  "name": "Perandus Seal",
+  "base": "Gold Ring",
+  "req": 0
+ },
+ {
+  "name": "Perfidy",
+  "base": "Knight Armour",
+  "req": 0
+ },
+ {
+  "name": "Periphery",
+  "base": "Heartwood Shortbow",
+  "req": 0
+ },
+ {
+  "name": "Pillar of the Caged God",
+  "base": "Variant: Pre 0.2.0",
+  "req": 0
+ },
+ {
+  "name": "Plaguefinger",
+  "base": "Gauze Wraps",
+  "req": 0
+ },
+ {
+  "name": "Polcirkeln",
+  "base": "Sapphire Ring",
+  "req": 0
+ },
+ {
+  "name": "Powertread",
+  "base": "Hunting Shoes",
+  "req": 0
+ },
+ {
+  "name": "Pragmatism",
+  "base": "Explorer Armour",
+  "req": 52
+ },
+ {
+  "name": "Prayers for Rain",
+  "base": "Keth Raiment",
+  "req": 0
+ },
+ {
+  "name": "Prism Guardian",
+  "base": "Sectarian Crest Shield",
+  "req": 0
+ },
+ {
+  "name": "Prized Pain",
+  "base": "Iron Ring",
+  "req": 48
+ },
+ {
+  "name": "Quatl's Molt",
+  "base": "Serpentscale Coat",
+  "req": 0
+ },
+ {
+  "name": "Quecholli",
+  "base": "Crumbling Maul",
+  "req": 0
+ },
+ {
+  "name": "Queen of the Forest",
+  "base": "Smuggler Coat",
+  "req": 0
+ },
+ {
+  "name": "Quill Rain",
+  "base": "Shortbow",
+  "req": 0
+ },
+ {
+  "name": "Radiant Grief",
+  "base": "Lace Hood",
+  "req": 0
+ },
+ {
+  "name": "Rampart Raptor",
+  "base": "Tense Crossbow",
+  "req": 0
+ },
+ {
+  "name": "Rathpith Globe",
+  "base": "Sacred Focus",
+  "req": 0
+ },
+ {
+  "name": "Rearguard",
+  "base": "Blunt Quiver",
+  "req": 0
+ },
+ {
+  "name": "Redblade Banner",
+  "base": "Heraldric Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Redemption",
+  "base": "Trarthan Cannon",
+  "req": 0
+ },
+ {
+  "name": "Redflare Conduit",
+  "base": "Anchorite Garb",
+  "req": 0
+ },
+ {
+  "name": "Revered Resin",
+  "base": "Amber Amulet",
+  "req": 0
+ },
+ {
+  "name": "Reverie",
+  "base": "Shaman Mantle",
+  "req": 0
+ },
+ {
+  "name": "Rise of the Phoenix",
+  "base": "Omen Crest Shield",
+  "req": 0
+ },
+ {
+  "name": "Rondel de Ezo",
+  "base": "Plated Buckler",
+  "req": 0
+ },
+ {
+  "name": "Rondel of Fragility",
+  "base": "Lunar Amulet",
+  "req": 0
+ },
+ {
+  "name": "Runeseeker's Call",
+  "base": "Runic Fork",
+  "req": 0
+ },
+ {
+  "name": "Ryslatha's Coil",
+  "base": "Ornate Belt",
+  "req": 0
+ },
+ {
+  "name": "Sacred Flame",
+  "base": "Shrine Sceptre",
+  "req": 55
+ },
+ {
+  "name": "Sacrosanctum",
+  "base": "Corvus Mantle",
+  "req": 0
+ },
+ {
+  "name": "Sadist's Mercy",
+  "base": "Flanged Mace",
+  "req": 0
+ },
+ {
+  "name": "Saffell's Frame",
+  "base": "Emblem Crest Shield",
+  "req": 0
+ },
+ {
+  "name": "Safrin's Resolve",
+  "base": "Ring",
+  "req": 40
+ },
+ {
+  "name": "Saitha's Spear",
+  "base": "Barbed Spear",
+  "req": 0
+ },
+ {
+  "name": "Sands of Silk",
+  "base": "Shrouded Vest",
+  "req": 0
+ },
+ {
+  "name": "Sandstorm Visage",
+  "base": "Chain Tiara",
+  "req": 52
+ },
+ {
+  "name": "Sanguine Diviner",
+  "base": "Bone Wand",
+  "req": 0
+ },
+ {
+  "name": "Scold's Bridle",
+  "base": "Jade Tiara",
+  "req": 0
+ },
+ {
+  "name": "Sculpted Suffering",
+  "base": "Warpick",
+  "req": 0
+ },
+ {
+  "name": "Seed of Cataclysm",
+  "base": "Lazuli Ring",
+  "req": 0
+ },
+ {
+  "name": "Seeing Stars",
+  "base": "{variant:1,2}Plated Mace",
+  "req": 0
+ },
+ {
+  "name": "Serle's Grit",
+  "base": "Kalguuran Forgehammer",
+  "req": 0
+ },
+ {
+  "name": "Serpent's Egg",
+  "base": "Gold Amulet",
+  "req": 0
+ },
+ {
+  "name": "Serpent's Lesson",
+  "base": "Tonal Focus",
+  "req": 0
+ },
+ {
+  "name": "Shackles of the Wretched",
+  "base": "Aged Cuffs",
+  "req": 0
+ },
+ {
+  "name": "Shankgonne",
+  "base": "Covered Sabatons",
+  "req": 0
+ },
+ {
+  "name": "Shavronne's Satchel",
+  "base": "Fine Belt",
+  "req": 0
+ },
+ {
+  "name": "Shyaba",
+  "base": "Temple Maul",
+  "req": 0
+ },
+ {
+  "name": "Sierran Inheritance",
+  "base": "Marabout Garb",
+  "req": 0
+ },
+ {
+  "name": "Silks of Veneration",
+  "base": "Enlightened Robe",
+  "req": 0
+ },
+ {
+  "name": "Silverthorne",
+  "base": "Spiked Buckler",
+  "req": 0
+ },
+ {
+  "name": "Sine Aequo",
+  "base": "Grand Manchettes",
+  "req": 0
+ },
+ {
+  "name": "Sire of Shards",
+  "base": "Chiming Staff",
+  "req": 0
+ },
+ {
+  "name": "Skin of the Loyal",
+  "base": "Garment",
+  "req": 0
+ },
+ {
+  "name": "Skysliver",
+  "base": "Winged Spear",
+  "req": 0
+ },
+ {
+  "name": "Slivertongue",
+  "base": "Zealot Bow",
+  "req": 0
+ },
+ {
+  "name": "Snakebite",
+  "base": "Spined Bracers",
+  "req": 0
+ },
+ {
+  "name": "Snakepit",
+  "base": "Pearl Ring",
+  "req": 0
+ },
+ {
+  "name": "Solus Ipse",
+  "base": "Grand Visage",
+  "req": 0
+ },
+ {
+  "name": "Soul Mantle",
+  "base": "Sacrificial Mantle",
+  "req": 0
+ },
+ {
+  "name": "Soul Tether",
+  "base": "Long Belt",
+  "req": 0
+ },
+ {
+  "name": "Spire of Ire",
+  "base": "Helix Spear",
+  "req": 0
+ },
+ {
+  "name": "Splinter of Lorrata",
+  "base": "Hardwood Spear",
+  "req": 0
+ },
+ {
+  "name": "Splinterheart",
+  "base": "Recurve Bow",
+  "req": 0
+ },
+ {
+  "name": "Starkonja's Head",
+  "base": "Leatherbound Hood",
+  "req": 0
+ },
+ {
+  "name": "Stone of Lazhwar",
+  "base": "Lapis Amulet",
+  "req": 0
+ },
+ {
+  "name": "Strugglescream",
+  "base": "Stellar Amulet",
+  "req": 52
+ },
+ {
+  "name": "Sunsplinter",
+  "base": "Array Buckler",
+  "req": 0
+ },
+ {
+  "name": "Surefooted Sigil",
+  "base": "Jade Amulet",
+  "req": 0
+ },
+ {
+  "name": "Svalinn",
+  "base": "Crucible Tower Shield",
+  "req": 60
+ },
+ {
+  "name": "Sylvan's Effigy",
+  "base": "Stoic Sceptre",
+  "req": 62
+ },
+ {
+  "name": "Tabula Rasa",
+  "base": "Garment",
+  "req": 0
+ },
+ {
+  "name": "Tangletongue",
+  "base": "Forked Spear",
+  "req": 0
+ },
+ {
+  "name": "Taryn's Shiver",
+  "base": "Gelid Staff",
+  "req": 0
+ },
+ {
+  "name": "Temporalis",
+  "base": "Silk Robe",
+  "req": 64
+ },
+ {
+  "name": "Tetzlapokal's Desire",
+  "base": "Votive Raiment",
+  "req": 0
+ },
+ {
+  "name": "The Anvil",
+  "base": "Bloodstone Amulet",
+  "req": 0
+ },
+ {
+  "name": "The Auspex",
+  "base": "Exquisite Vest",
+  "req": 0
+ },
+ {
+  "name": "The Barrow Dweller",
+  "base": "Rogue Armour",
+  "req": 0
+ },
+ {
+  "name": "The Black Doubt",
+  "base": "Hexer's Robe",
+  "req": 0
+ },
+ {
+  "name": "The Black Insignia",
+  "base": "Corsair Cap",
+  "req": 0
+ },
+ {
+  "name": "The Blood Thorn",
+  "base": "Wrapped Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "The Brass Dome",
+  "base": "Champion Cuirass",
+  "req": 0
+ },
+ {
+  "name": "The Bringer of Rain",
+  "base": "Decorated Helm",
+  "req": 0
+ },
+ {
+  "name": "The Burden of Shadows",
+  "base": "Chiming Staff",
+  "req": 56
+ },
+ {
+  "name": "The Burrower",
+  "base": "Topaz Ring",
+  "req": 0
+ },
+ {
+  "name": "The Coming Calamity",
+  "base": "Heroic Armour",
+  "req": 0
+ },
+ {
+  "name": "The Covenant",
+  "base": "Altar Robe",
+  "req": 0
+ },
+ {
+  "name": "The Dancing Mirage",
+  "base": "Wayfarer Jacket",
+  "req": 0
+ },
+ {
+  "name": "The Dark Defiler",
+  "base": "Rattling Sceptre",
+  "req": 0
+ },
+ {
+  "name": "The Deepest Tower",
+  "base": "Spiritbone Crown",
+  "req": 0
+ },
+ {
+  "name": "The Devouring Diadem",
+  "base": "Wicker Tiara",
+  "req": 0
+ },
+ {
+  "name": "The Empty Roar",
+  "base": "Cultist Greathammer",
+  "req": 0
+ },
+ {
+  "name": "The Eternal Spark",
+  "base": "Crystal Focus",
+  "req": 0
+ },
+ {
+  "name": "The Everlasting Gaze",
+  "base": "Azure Amulet",
+  "req": 0
+ },
+ {
+  "name": "The Fallen Formation",
+  "base": "Lamellar Mail",
+  "req": 0
+ },
+ {
+  "name": "The Gnashing Sash",
+  "base": "Wide Belt",
+  "req": 60
+ },
+ {
+  "name": "The Hammer of Faith",
+  "base": "Giant Maul",
+  "req": 0
+ },
+ {
+  "name": "The Hollow Mask",
+  "base": "Hewn Mask",
+  "req": 0
+ },
+ {
+  "name": "The Infinite Pursuit",
+  "base": "Bronze Greaves",
+  "req": 0
+ },
+ {
+  "name": "The Knight-errant",
+  "base": "Mail Sabatons",
+  "req": 0
+ },
+ {
+  "name": "The Last Lament",
+  "base": "Desolate Crossbow",
+  "req": 0
+ },
+ {
+  "name": "The Lethal Draw",
+  "base": "Sacral Quiver",
+  "req": 0
+ },
+ {
+  "name": "The Mutable Star",
+  "base": "Cleric Vestments",
+  "req": 0
+ },
+ {
+  "name": "The Ordained",
+  "base": "Grand Spear",
+  "req": 0
+ },
+ {
+  "name": "The Pandemonius",
+  "base": "Lapis Amulet",
+  "req": 52
+ },
+ {
+  "name": "The Prisoner's Manacles",
+  "base": "Kalguuran Cuffs",
+  "req": 0
+ },
+ {
+  "name": "The Rat Cage",
+  "base": "Scout's Vest",
+  "req": 0
+ },
+ {
+  "name": "The Raven's Flock",
+  "base": "Perching Staff",
+  "req": 0
+ },
+ {
+  "name": "The Road Warrior",
+  "base": "Raider Plate",
+  "req": 0
+ },
+ {
+  "name": "The Searing Touch",
+  "base": "Pyrophyte Staff",
+  "req": 0
+ },
+ {
+  "name": "The Sentry",
+  "base": "Gothic Quarterstaff",
+  "req": 0
+ },
+ {
+  "name": "The Smiling Knight",
+  "base": "Cowled Helm",
+  "req": 0
+ },
+ {
+  "name": "The Sunken Vessel",
+  "base": "Knight Armour",
+  "req": 0
+ },
+ {
+  "name": "The Surrender",
+  "base": "{variant:1}Stone Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "The Taming",
+  "base": "Prismatic Ring",
+  "req": 42
+ },
+ {
+  "name": "The Three Dragons",
+  "base": "Solid Mask",
+  "req": 0
+ },
+ {
+  "name": "The Unborn Lich",
+  "base": "Ravenous Staff",
+  "req": 0
+ },
+ {
+  "name": "The Unleashed",
+  "base": "Revered Vestments",
+  "req": 0
+ },
+ {
+  "name": "The Vertex",
+  "base": "Tribal Mask",
+  "req": 0
+ },
+ {
+  "name": "The Vile Knight",
+  "base": "Shielded Helm",
+  "req": 0
+ },
+ {
+  "name": "The Wailing Wall",
+  "base": "Effigial Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "The Whispering Ice",
+  "base": "Permafrost Staff",
+  "req": 0
+ },
+ {
+  "name": "The Wicked Quill",
+  "base": "Withered Wand",
+  "req": 0
+ },
+ {
+  "name": "Thief's Torment",
+  "base": "Emerald Ring",
+  "req": 0
+ },
+ {
+  "name": "Threaded Light",
+  "base": "Woven Focus",
+  "req": 0
+ },
+ {
+  "name": "Thrillsteel",
+  "base": "Spired Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Thunderfist",
+  "base": "Utility Wraps",
+  "req": 0
+ },
+ {
+  "name": "Thunderstep",
+  "base": "Steeltoe Boots",
+  "req": 0
+ },
+ {
+  "name": "Tidebreaker",
+  "base": "Pointed Maul",
+  "req": 0
+ },
+ {
+  "name": "Titanrot Cataphract",
+  "base": "Maraketh Cuirass",
+  "req": 0
+ },
+ {
+  "name": "Trampletoe",
+  "base": "Trimmed Greaves",
+  "req": 0
+ },
+ {
+  "name": "Treefingers",
+  "base": "Riveted Mitts",
+  "req": 0
+ },
+ {
+  "name": "Trenchtimbre",
+  "base": "Spiked Club",
+  "req": 0
+ },
+ {
+  "name": "Trephina",
+  "base": "Forge Maul",
+  "req": 0
+ },
+ {
+  "name": "Twisted Empyrean",
+  "base": "Aberrant Sledge",
+  "req": 0
+ },
+ {
+  "name": "Tyranny's Grip",
+  "base": "Ironhead Spear",
+  "req": 0
+ },
+ {
+  "name": "Umbilicus Immortalis",
+  "base": "Linen Belt",
+  "req": 24
+ },
+ {
+  "name": "Ungil's Harmony",
+  "base": "Azure Amulet",
+  "req": 25
+ },
+ {
+  "name": "Valako's Vice",
+  "base": "Plate Gauntlets",
+  "req": 0
+ },
+ {
+  "name": "Veil of the Night",
+  "base": "Martyr Crown",
+  "req": 0
+ },
+ {
+  "name": "Veilpiercer",
+  "base": "Amethyst Ring",
+  "req": 0
+ },
+ {
+  "name": "Venopuncture",
+  "base": "Iron Ring",
+  "req": 36
+ },
+ {
+  "name": "Ventor's Gamble",
+  "base": "Gold Ring",
+  "req": 64
+ },
+ {
+  "name": "Vestige of Darkness",
+  "base": "Tenebrous Crown",
+  "req": 0
+ },
+ {
+  "name": "Vigilant View",
+  "base": "Emerald Ring",
+  "req": 0
+ },
+ {
+  "name": "Vis Mortis",
+  "base": "Plated Raiment",
+  "req": 0
+ },
+ {
+  "name": "Visage of Ayah",
+  "base": "Beaded Circlet",
+  "req": 0
+ },
+ {
+  "name": "Voll's Protector",
+  "base": "{variant:1}Ironclad Vestments",
+  "req": 0
+ },
+ {
+  "name": "Voltaxic Rift",
+  "base": "Fanatic Bow",
+  "req": 0
+ },
+ {
+  "name": "Waistgate",
+  "base": "Heavy Belt",
+  "req": 0
+ },
+ {
+  "name": "Wake of Destruction",
+  "base": "Secured Leggings",
+  "req": 0
+ },
+ {
+  "name": "Wandering Reliquary",
+  "base": "Steel Plate",
+  "req": 0
+ },
+ {
+  "name": "Wanderlust",
+  "base": "Wrapped Sandals",
+  "req": 0
+ },
+ {
+  "name": "Waveshaper",
+  "base": "Tideseer Mantle",
+  "req": 0
+ },
+ {
+  "name": "Whisper of the Brotherhood",
+  "base": "Sapphire Ring",
+  "req": 32
+ },
+ {
+  "name": "Widow's Reign",
+  "base": "Knight Armour",
+  "req": 0
+ },
+ {
+  "name": "Widowhail",
+  "base": "Crude Bow",
+  "req": 0
+ },
+ {
+  "name": "Window to Paradise",
+  "base": "Barricade Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Windscream",
+  "base": "Feathered Sandals",
+  "req": 0
+ },
+ {
+  "name": "Wings of Caelyn",
+  "base": "Rusted Greathelm",
+  "req": 0
+ },
+ {
+  "name": "Wondertrap",
+  "base": "Silk Slippers",
+  "req": 0
+ },
+ {
+  "name": "Wulfsbane",
+  "base": "Painted Tower Shield",
+  "req": 0
+ },
+ {
+  "name": "Wylund's Stake",
+  "base": "Smithing Hammer",
+  "req": 0
+ },
+ {
+  "name": "Xoph's Blood",
+  "base": "Amber Amulet",
+  "req": 52
+ },
+ {
+  "name": "Yoke of Suffering",
+  "base": "Bloodstone Amulet",
+  "req": 0
+ },
+ {
+  "name": "Yriel's Fostering",
+  "base": "Strider Vest",
+  "req": 0
+ },
+ {
+  "name": "Zaida's Longevity",
+  "base": "Ring",
+  "req": 40
+ },
+ {
+  "name": "Zerphi's Genesis",
+  "base": "Heavy Belt",
+  "req": 56
+ },
+ {
+  "name": "Zerphi's Serape",
+  "base": "Scalper's Jacket",
+  "req": 0
+ }
+]

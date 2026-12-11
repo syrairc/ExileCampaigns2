@@ -47,37 +47,37 @@ public class PathRenderSettings
     public ToggleNode ShowGroundPathOnlyWithClosedMap { get; set; } = new ToggleNode(false);
 
     [Menu("Path color")]
-    public ColorNode PathColor { get; set; } = new ColorNode(Color.FromArgb(132, 104, 255, 0));
+    public ColorNode PathColor { get; set; } = new ColorNode(Color.FromArgb(255, 0, 255, 20));
 
-    [Menu("Highlight shortest path", "When a step draws several paths at once, tint the shortest one a different color")]
+    [Menu("Highlight shortest path", "When a step draws several paths at once, tint the shortest a different color")]
     public ToggleNode HighlightShortest { get; set; } = new ToggleNode(true);
 
     [Menu("Shortest path color")]
     public ColorNode ShortestPathColor { get; set; } = new ColorNode(Color.FromArgb(255, 120, 255, 120));
 
     [Menu("Path thickness")]
-    public RangeNode<float> PathThickness { get; set; } = new RangeNode<float>(3.5f, 1f, 20f);
+    public RangeNode<float> PathThickness { get; set; } = new RangeNode<float>(3f, 1f, 20f);
 
     [Menu("Draw every Nth point", "Thin the path by drawing only every Nth grid point (higher = sparser/faster)")]
-    public RangeNode<int> DrawEveryNthSegment { get; set; } = new RangeNode<int>(1, 1, 10);
+    public RangeNode<int> DrawEveryNthSegment { get; set; } = new RangeNode<int>(10, 1, 10);
 
     [Menu("Flowing comets", "Slide comet sprites along the ground path toward the objective (in addition to / instead of the line)")]
     public ToggleNode ShowComets { get; set; } = new ToggleNode(true);
 
     [Menu("Comets only (hide line)", "When comets are on, don't draw the solid ground line")]
-    public ToggleNode CometsOnly { get; set; } = new ToggleNode(false);
+    public ToggleNode CometsOnly { get; set; } = new ToggleNode(true);
 
     [Menu("Comet color")]
-    public ColorNode CometColor { get; set; } = new ColorNode(Color.FromArgb(255, 104, 255, 0));
+    public ColorNode CometColor { get; set; } = new ColorNode(Color.FromArgb(255, 36, 255, 0));
 
     [Menu("Comet spacing", "Grid units between comets; count scales with path length (smaller = denser)")]
-    public RangeNode<float> CometSpacing { get; set; } = new RangeNode<float>(60f, 10f, 400f);
+    public RangeNode<float> CometSpacing { get; set; } = new RangeNode<float>(25f, 10f, 400f);
 
     [Menu("Comet size", "Comet length in grid units")]
-    public RangeNode<float> CometSize { get; set; } = new RangeNode<float>(14f, 1f, 80f);
+    public RangeNode<float> CometSize { get; set; } = new RangeNode<float>(5f, 1f, 80f);
 
     [Menu("Comet speed", "Flow speed in grid units per second")]
-    public RangeNode<float> CometSpeed { get; set; } = new RangeNode<float>(60f, 5f, 300f);
+    public RangeNode<float> CometSpeed { get; set; } = new RangeNode<float>(36.8f, 5f, 300f);
 }
 
 // golden arrow over the step's interact target, plus the interaction auto-advance thresholds
@@ -94,7 +94,7 @@ public class InteractIndicatorSettings
     public RangeNode<float> IconSize { get; set; } = new RangeNode<float>(70f, 8f, 400f);
 
     [Menu("Bob speed", "How fast the arrow bobs up and down (0 = steady)")]
-    public RangeNode<float> BobSpeed { get; set; } = new RangeNode<float>(14f, 0f, 15f);
+    public RangeNode<float> BobSpeed { get; set; } = new RangeNode<float>(5f, 0f, 15f);
 
     [Menu("Bob distance", "How far the arrow travels up/down while bobbing, in pixels")]
     public RangeNode<float> BobDistance { get; set; } = new RangeNode<float>(20f, 0f, 100f);
@@ -117,13 +117,13 @@ public class MinimapIconSettings
     public ToggleNode Enable { get; set; } = new ToggleNode(true);
 
     [Menu("Icon size", "Icon size in pixels on the large map")]
-    public RangeNode<int> IconSize { get; set; } = new RangeNode<int>(24, 8, 128);
+    public RangeNode<int> IconSize { get; set; } = new RangeNode<int>(36, 8, 128);
+
+    [Menu("Lookahead steps", "Only show icons for the current step plus this many upcoming steps (same area). 0 = current step only")]
+    public RangeNode<int> Lookahead { get; set; } = new RangeNode<int>(3, 0, 12);
 
     [Menu("Pulse current step", "Animate the icons belonging to the current objective so they stand out")]
     public ToggleNode PulseCurrent { get; set; } = new ToggleNode(true);
-
-    [Menu("Lookahead steps", "Only draw icons for the current step and the next N steps in this area (0 = current step only)")]
-    public RangeNode<int> Lookahead { get; set; } = new RangeNode<int>(3, 0, 12);
 }
 
 // per-overlay placement + styling, one instance each so they move/style/toggle independently.
@@ -149,10 +149,113 @@ public class OverlayStyle
     [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
     [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(6, 0, 40);
 
+    // build panel only (it's the sole user of this class). 99 = everything, same as before these existed.
+    [Menu("Levels ahead", "Hide build entries that need more than this many levels above yours (99 = show all)")]
+    public RangeNode<int> LevelsAhead { get; set; } = new RangeNode<int>(99, 0, 99);
+    [Menu("Max lines", "Cap the panel height; the rest collapse into a '+N more' row (0 = no cap)")]
+    public RangeNode<int> MaxLines { get; set; } = new RangeNode<int>(0, 0, 60);
+
     // -- Hidden: set by drag-to-move / right-edge resize, persisted but not in the menu --
     [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(40, 0, 4000);
     [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(300, 0, 2160);
     [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(0, 0, 2000);
+}
+
+// the XP/stats overlay: OverlayStyle fields (same names so old json loads) plus per-row visibility toggles
+// for the redesigned 2a panel. standalone, not inheriting, matching the StepsOverlayStyle pattern.
+[Submenu]
+public class CharStatsOverlayStyle
+{
+    [Menu("Enabled")]
+    public ToggleNode Enable { get; set; } = new ToggleNode(true);
+
+    [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
+    [Menu("Header color")] public ColorNode HeaderColor { get; set; } = new ColorNode(Color.FromArgb(255, 235, 200, 110));
+    [Menu("Background color", "Alpha controls opacity; alpha 0 = no panel background")]
+    public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(140, 8, 8, 12));
+    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(180, 90, 90, 110));
+
+    [Menu("Text size", "Font height in pixels")]
+    public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(16f, 8f, 48f);
+    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
+    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(20, 0, 40);
+
+    // -- what to show, one row/block each. all on by default (matches the old always-shown panel). --
+    [Menu("Show run/act timers")] public ToggleNode ShowTimers { get; set; } = new ToggleNode(true);
+    [Menu("Show XP bar")] public ToggleNode ShowXpBar { get; set; } = new ToggleNode(true);
+    [Menu("Show XP/h")] public ToggleNode ShowXpRate { get; set; } = new ToggleNode(true);
+    [Menu("Show XP to level")] public ToggleNode ShowXpToGo { get; set; } = new ToggleNode(true);
+    [Menu("Show ETA to level")] public ToggleNode ShowEta { get; set; } = new ToggleNode(true);
+
+    // XP penalty display: 0 = Bar (safe-zone axis + ticks + label), 1 = Text (just the line), 2 = Off.
+    [Menu("XP penalty display")]
+    public RangeNode<int> PenaltyMode { get; set; } = new RangeNode<int>(0, 0, 2);
+
+    // -- Hidden: set by drag-to-move / right-edge resize, persisted but not in the menu --
+    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(40, 0, 4000);
+    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(60, 0, 2160);
+    [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(400, 0, 2000);
+}
+
+// final-step checklist: every passive-point quest, ticked off as its grant flag sets. no per-row
+// toggles (nothing to configure per row), same minimal shape as CharStatsOverlayStyle.
+[Submenu]
+public class ChecklistOverlayStyle
+{
+    [Menu("Enabled")]
+    public ToggleNode Enable { get; set; } = new ToggleNode(true);
+
+    [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
+    [Menu("Header color")] public ColorNode HeaderColor { get; set; } = new ColorNode(Color.FromArgb(255, 235, 200, 110));
+    [Menu("Background color", "Alpha controls opacity; alpha 0 = no panel background")]
+    public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(140, 8, 8, 12));
+    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(180, 90, 90, 110));
+
+    [Menu("Text size", "Font height in pixels")]
+    public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(16f, 8f, 48f);
+    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
+    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(6, 0, 40);
+
+    // -- Hidden: set by drag-to-move / right-edge resize, persisted but not in the menu --
+    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(400, 0, 4000);
+    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(300, 0, 2160);
+    [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(0, 0, 2000);
+}
+
+// corner markers on inventory items and outlines on quest rewards that are part of the build.
+[Submenu]
+public class BuildIndicatorStyle
+{
+    [Menu("Enabled")] public ToggleNode Enable { get; set; } = new ToggleNode(true);
+
+    [Menu("Highlight quest rewards", "Outline quest reward offers that are in your build")]
+    public ToggleNode HighlightQuestRewards { get; set; } = new ToggleNode(true);
+
+    [Menu("Highlight vendor items", "Outline vendor/merchant items that are in your build")]
+    public ToggleNode HighlightVendorItems { get; set; } = new ToggleNode(true);
+
+    [Menu("Highlight stash items", "Outline stash items that are in your build (gems tab + normal tabs)")]
+    public ToggleNode HighlightStashItems { get; set; } = new ToggleNode(true);
+
+    [Menu("Mark inventory items", "Corner marker on inventory items that are in your build")]
+    public ToggleNode MarkInventory { get; set; } = new ToggleNode(true);
+
+    [Menu("Equipped color", "Already worn or socketed")]
+    public ColorNode UsedColor { get; set; } = new ColorNode(Color.FromArgb(200, 120, 120, 120));
+
+    [Menu("Usable now color")]
+    public ColorNode EquippableColor { get; set; } = new ColorNode(Color.FromArgb(255, 120, 210, 120));
+
+    [Menu("Soon color")]
+    public ColorNode SoonColor { get; set; } = new ColorNode(Color.FromArgb(255, 230, 200, 70));
+
+    [Menu("Later color")]
+    public ColorNode LaterColor { get; set; } = new ColorNode(Color.FromArgb(255, 120, 160, 230));
+
+    [Menu("Soon window", "Levels away from the target level that still count as soon")]
+    public RangeNode<int> SoonWindow { get; set; } = new RangeNode<int>(3, 1, 20);
+
+    [Menu("Marker size")] public RangeNode<float> Size { get; set; } = new RangeNode<float>(12f, 4f, 30f);
 }
 
 // steps overlay: OverlayStyle plus prev/current/future window controls and a current-step colour.
@@ -166,29 +269,37 @@ public class StepsOverlayStyle
 
     // -- Colors --
     [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
-    [Menu("Header color", "Colour of the ACT / INTERLUDES stage header")]
+    [Menu("Header color", "Colour of the ACT stage header")]
     public ColorNode HeaderColor { get; set; } = new ColorNode(Color.FromArgb(255, 235, 200, 110));
     [Menu("Current-step color", "Colour of the active step so it stands out")]
     public ColorNode CurrentColor { get; set; } = new ColorNode(Color.FromArgb(255, 120, 220, 255));
     [Menu("Optional color")] public ColorNode OptionalColor { get; set; } = new ColorNode(Color.FromArgb(255, 150, 150, 150));
+    [Menu("League-start color", "Colour of league-start steps (crafting recipes, trials) so they stand out")]
+    public ColorNode LeagueStartColor { get; set; } = new ColorNode(Color.FromArgb(255, 200, 140, 255));
     [Menu("Background color", "Alpha controls opacity; alpha 0 = no panel background")]
     public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(140, 8, 8, 12));
     [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(180, 90, 90, 110));
 
     // -- Sliders --
     [Menu("Text size", "Font height in pixels")]
-    public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(16f, 8f, 48f);
-    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(1, 0, 8);
-    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(10, 0, 40);
+    public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(16.8f, 8f, 48f);
+    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
+    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(20, 0, 40);
     [Menu("Steps shown behind", "How many completed steps to show above the current one")]
-    public RangeNode<int> StepsBehind { get; set; } = new RangeNode<int>(2, 0, 12);
+    public RangeNode<int> StepsBehind { get; set; } = new RangeNode<int>(0, 0, 12);
     [Menu("Steps shown ahead", "How many upcoming steps to show below the current one")]
-    public RangeNode<int> StepsAhead { get; set; } = new RangeNode<int>(9, 0, 12);
+    public RangeNode<int> StepsAhead { get; set; } = new RangeNode<int>(3, 0, 12);
+
+    // -- progress bars above the step list (redesigned 3b panel), on by default --
+    [Menu("Show campaign progress bar", "Segmented 10-act bar + overall percent above the steps")]
+    public ToggleNode ShowCampaignBar { get; set; } = new ToggleNode(true);
+    [Menu("Show act progress bar", "Per-act progress bar + percent above the steps")]
+    public ToggleNode ShowActBar { get; set; } = new ToggleNode(true);
 
     // -- Hidden: set by drag-to-move / right-edge resize, persisted but not in the menu --
     [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(40, 0, 4000);
     [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(300, 0, 2160);
-    [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(0, 0, 2000);
+    [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(400, 0, 2000);
 }
 
 // transient top-centre banner shown when the tracker auto-advances on a zone change
@@ -204,23 +315,26 @@ public class BannerStyle
         "(needs overlays unlocked to drag). Turn off when done.")]
     public ToggleNode Preview { get; set; } = new ToggleNode(false);
 
+    [Menu("Persistent", "Keep the banner up until the next auto-advance instead of fading after the duration")]
+    public ToggleNode Persistent { get; set; } = new ToggleNode(false);
+
     // -- Colors --
     [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
     [Menu("Background color", "Alpha controls opacity")]
     public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(170, 8, 8, 12));
-    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(200, 120, 220, 255));
+    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(40, 120, 220, 255));
 
     // -- Sliders --
     [Menu("Text size", "Font height in pixels")]
     public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(28f, 8f, 96f);
-    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
+    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(1, 0, 8);
     [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(12, 0, 60);
     [Menu("Duration (seconds)", "How long the banner stays on screen; it fades out over the last 0.5s")]
-    public RangeNode<float> DurationSeconds { get; set; } = new RangeNode<float>(8f, 0.5f, 15f);
+    public RangeNode<float> DurationSeconds { get; set; } = new RangeNode<float>(4f, 0.5f, 15f);
 
     // -- Hidden: set by dragging in Preview mode, persisted but not in the menu --
-    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(960, 0, 4000);
-    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(80, 0, 2160);
+    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(1717, 0, 4000);
+    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(394, 0, 2160);
     [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(900, 0, 2000);
 }
 
@@ -236,19 +350,19 @@ public class ToastSettings
 
     [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
     [Menu("Background color", "Alpha controls opacity")]
-    public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(215, 8, 8, 12));
-    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(160, 120, 120, 160));
+    public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(104, 8, 8, 12));
+    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(83, 120, 120, 160));
 
     [Menu("Text size", "Font height in pixels")]
     public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(20f, 8f, 72f);
     [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(1, 0, 8);
-    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(8, 0, 40);
+    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(10, 0, 40);
     [Menu("Duration (seconds)", "How long each toast stays; it fades out over the last 0.5s")]
-    public RangeNode<float> DurationSeconds { get; set; } = new RangeNode<float>(5f, 0.5f, 15f);
+    public RangeNode<float> DurationSeconds { get; set; } = new RangeNode<float>(1.6f, 0.5f, 15f);
 
     // -- Hidden: set by dragging in Preview mode (centre X / top Y / wrap width), persisted but not in the menu --
-    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(960, 0, 4000);
-    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(880, 0, 2160);
+    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(1730, 0, 4000);
+    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(1034, 0, 2160);
     [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(600, 0, 2000);
 }
 
@@ -262,26 +376,6 @@ public class EditorSettings
     // first-use position of the controls window; ImGui owns drag/resize after that. persisted, not in menu.
     [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(40, 0, 4000);
     [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(500, 0, 2160);
-}
-
-// corner markers drawn on inventory items that belong to the active build: colour by how close you are to
-// the planned equip level, grey once the item has been equipped (detected from worn gear).
-[Submenu]
-public class GearIndicatorSettings
-{
-    [Menu("Enabled", "Draw a corner marker on build items in your inventory")]
-    public ToggleNode Enable { get; set; } = new ToggleNode(true);
-
-    [Menu("Marker size", "Corner triangle size in pixels")]
-    public RangeNode<float> Size { get; set; } = new RangeNode<float>(14f, 6f, 40f);
-
-    [Menu("Soon window (levels)", "Yellow when the planned level is within this many levels; red beyond it")]
-    public RangeNode<int> SoonWindow { get; set; } = new RangeNode<int>(3, 1, 20);
-
-    [Menu("Equippable now")] public ColorNode EquippableColor { get; set; } = new ColorNode(Color.FromArgb(255, 90, 200, 90));
-    [Menu("Soon")] public ColorNode SoonColor { get; set; } = new ColorNode(Color.FromArgb(255, 230, 200, 70));
-    [Menu("Later")] public ColorNode LaterColor { get; set; } = new ColorNode(Color.FromArgb(255, 220, 80, 70));
-    [Menu("Used (equipped)")] public ColorNode UsedColor { get; set; } = new ColorNode(Color.FromArgb(255, 130, 130, 130));
 }
 
 // tester-facing diagnostics: opt-in rolling event recorder + a one-shot JSON export for bug reports.
@@ -302,6 +396,105 @@ public class DiagnosticsSettings
     public ButtonNode ExportNow { get; set; } = new ButtonNode();
 }
 
+// waypoint destination ring placement. offsets + scale are fractions of the map area's on-screen height,
+// so tuning holds across resolutions AND campaign progress. the node art has no size, so the ring is
+// offset from its top-left anchor.
+[Submenu]
+public class WaypointOverlaySettings
+{
+    [Menu("Enabled", "On a 'Waypoint to X' step, highlight which waypoint to click on the open World Map")]
+    public ToggleNode Enable { get; set; } = new ToggleNode(true);
+
+    [Menu("Center X offset", "Ring centre X, as a fraction of the map panel height")]
+    public RangeNode<float> OffsetX { get; set; } = new RangeNode<float>(0.042f, -0.15f, 0.15f);
+
+    [Menu("Center Y offset", "Ring centre Y, as a fraction of the map panel height")]
+    public RangeNode<float> OffsetY { get; set; } = new RangeNode<float>(0.042f, -0.15f, 0.15f);
+
+    [Menu("Ring scale", "Ring radius, as a fraction of the map panel height")]
+    public RangeNode<float> Scale { get; set; } = new RangeNode<float>(0.038f, 0.005f, 0.15f);
+}
+
+[Submenu]
+public class GuidanceProviderSettings
+{
+    // 0 = in-game map (Radar), 1 = ExileMinimap panel. only consulted when both providers are live.
+    public RangeNode<int> Surface { get; set; } = new RangeNode<int>(0, 0, 1);
+
+    // remember an entity target/icon's last-seen grid spot so its path/icon survives the entity leaving load
+    // range. per-area (cleared on area change). town/hideout objects never move, so it's effectively permanent
+    // there; in combat zones the marker sits at last-seen until you re-approach or the step advances.
+    [Menu("Remember target locations", "Keep an entity path/icon at its last-seen spot when it leaves load range (per area). Great for towns where nothing moves.")]
+    public ToggleNode RememberTargetLocations { get; set; } = new ToggleNode(true);
+}
+
+[Submenu]
+public class AutoWalkSettings
+{
+    [Menu("Enabled", "Automate character movement along the guided path (ban risk - use at your own risk)")]
+    public ToggleNode Enable { get; set; } = new ToggleNode(false);
+
+    [Menu("Toggle key", "Start/stop auto-walk")]
+    public HotkeyNodeV2 ToggleKey { get; set; } = new HotkeyNodeV2(System.Windows.Forms.Keys.None);
+
+    [Menu("Hold key", "Auto-walk only while held")]
+    public HotkeyNodeV2 HoldKey { get; set; } = new HotkeyNodeV2(System.Windows.Forms.Keys.None);
+
+    [Menu("Lookahead distance", "How far ahead on the path (grid units) the cursor aims while walking")]
+    public RangeNode<float> LookaheadDistance { get; set; } = new RangeNode<float>(30f, 1f, 100f);
+
+    [Menu("Door scan range", "How far ahead (grid units) to look for a closed door blocking the path")]
+    public RangeNode<float> DoorScanRange { get; set; } = new RangeNode<float>(40f, 1f, 150f);
+
+    [Menu("Arrival radius", "How close (grid units) counts as 'reached' for the path end / a transition / a door")]
+    public RangeNode<float> ArrivalRadius { get; set; } = new RangeNode<float>(15f, 1f, 100f);
+
+    [Menu("Notification sound enabled", "Play a sound when auto-walk stops because the next step needs manual input")]
+    public ToggleNode NotifySoundEnable { get; set; } = new ToggleNode(true);
+
+    [IgnoreMenu] public TextNode NotifySoundPath { get; set; } = new TextNode("");
+}
+
+// in-process section timing for Tick/Render, plus a spike log. off by default; when off a timed section
+// costs one null check. see ExileCampaigns.Profiler.cs.
+[Submenu]
+public class ProfilerSettings
+{
+    [Menu("Enabled", "Time each Tick/Render section in-process. Leave off in normal play.")]
+    public ToggleNode Enable { get; set; } = new ToggleNode(false);
+
+    [Menu("Show overlay", "Draw the profiler panel (ranked by ms per second of wall clock)")]
+    public ToggleNode ShowOverlay { get; set; } = new ToggleNode(true);
+
+    [Menu("Rows", "How many sections to list, worst first")]
+    public RangeNode<int> MaxRows { get; set; } = new RangeNode<int>(14, 3, 40);
+
+    [Menu("Spike log threshold (ms)", "Append the per-section breakdown of any Render frame slower than this " +
+        "to 'perf-spikes.jsonl' in the config folder. 0 = off. This is what catches a one-off stall that a " +
+        "rolling average hides.")]
+    public RangeNode<int> SpikeLogMs { get; set; } = new RangeNode<int>(50, 0, 500);
+
+    [Menu("Reset counters")]
+    [JsonIgnore]
+    public ButtonNode Reset { get; set; } = new ButtonNode();
+
+    [Menu("Text color")] public ColorNode TextColor { get; set; } = new ColorNode(Color.White);
+    [Menu("Header color")] public ColorNode HeaderColor { get; set; } = new ColorNode(Color.FromArgb(255, 235, 200, 110));
+    [Menu("Background color", "Alpha controls opacity; alpha 0 = no panel background")]
+    public ColorNode BackgroundColor { get; set; } = new ColorNode(Color.FromArgb(200, 8, 8, 12));
+    [Menu("Border color")] public ColorNode BorderColor { get; set; } = new ColorNode(Color.FromArgb(180, 90, 90, 110));
+
+    [Menu("Text size", "Font height in pixels")]
+    public RangeNode<float> TextSize { get; set; } = new RangeNode<float>(14f, 8f, 48f);
+    [Menu("Border thickness", "0 = no border")] public RangeNode<int> BorderThickness { get; set; } = new RangeNode<int>(0, 0, 8);
+    [Menu("Padding")] public RangeNode<int> Padding { get; set; } = new RangeNode<int>(8, 0, 40);
+
+    // -- Hidden: set by drag-to-move / right-edge resize --
+    [IgnoreMenu] public RangeNode<int> PosX { get; set; } = new RangeNode<int>(900, 0, 4000);
+    [IgnoreMenu] public RangeNode<int> PosY { get; set; } = new RangeNode<int>(60, 0, 2160);
+    [IgnoreMenu] public RangeNode<int> MaxWidth { get; set; } = new RangeNode<int>(460, 0, 2000);
+}
+
 public class ExileCampaignsSettings : ISettings
 {
     public ToggleNode Enable { get; set; } = new ToggleNode(true);
@@ -309,6 +502,10 @@ public class ExileCampaignsSettings : ISettings
     [Menu("Lock overlays", "When off, drag any overlay with the left mouse button to reposition it. " +
         "Turn on once placed so clicks pass through to the game.")]
     public ToggleNode LockOverlays { get; set; } = new ToggleNode(true);
+
+    // what an overlay does when the character/inventory panel opens on top of it: 0 hide, 1 slide clear.
+    [Menu("Side panel behaviour", "Hide the overlay under an open character/inventory panel, or offset it out of the way.")]
+    public RangeNode<int> PanelAvoidMode { get; set; } = new RangeNode<int>(0, 0, 1);
 
     // auto-switch the active profile to the logged-in character. drawn manually atop the panel
     // by the profile manager; [IgnoreMenu] keeps it out of the reflected list.
@@ -319,19 +516,34 @@ public class ExileCampaignsSettings : ISettings
     public StepsOverlayStyle Steps { get; set; } = new StepsOverlayStyle();
 
     [Menu("Statistics", "Run timer + per-act split, level, XP%, current area, level gap, route progress, xp/hour")]
-    public OverlayStyle CharStats { get; set; } = new OverlayStyle { PosX = new RangeNode<int>(40, 0, 4000), PosY = new RangeNode<int>(600, 0, 2160) };
+    public CharStatsOverlayStyle CharStats { get; set; } = new CharStatsOverlayStyle();
 
-    [Menu("Build helper", "Build items/gems that are equippable now or become available next level")]
-    public OverlayStyle BuildHelper { get; set; } = new OverlayStyle { PosX = new RangeNode<int>(320, 0, 4000), PosY = new RangeNode<int>(300, 0, 2160) };
+    [Menu("Build planner", "What to equip now and what unlocks next, from the active build set")]
+    public OverlayStyle BuildPanel { get; set; } = new OverlayStyle
+    {
+        PosX = new RangeNode<int>(40, 0, 4000),
+        PosY = new RangeNode<int>(680, 0, 2160),
+        MaxWidth = new RangeNode<int>(400, 0, 2000),
+        Padding = new RangeNode<int>(20, 0, 40),
+    };
+
+    [Menu("Build indicators", "Inventory corner markers and quest-reward highlighting for build items")]
+    public BuildIndicatorStyle BuildIndicators { get; set; } = new BuildIndicatorStyle();
+
+    [Menu("Checklist", "On the final route step: every passive-point quest, ticked off as you earn it")]
+    public ChecklistOverlayStyle Checklist { get; set; } = new ChecklistOverlayStyle();
+
+    [Menu("XP rate window (min)", "Minutes of recent XP to average the xp/hour + time-to-level estimate over")]
+    public RangeNode<int> XpRateWindowMinutes { get; set; } = new RangeNode<int>(5, 1, 30);
+
+    [Menu("Alerts movable", "Let the banner and toasts be dragged even when overlays are locked (Alt-drag also works)")]
+    public ToggleNode AlertsMovable { get; set; } = new ToggleNode(false);
 
     [Menu("Auto-advance banner", "Large transient banner shown when the tracker auto-advances on a zone change")]
     public BannerStyle Banner { get; set; } = new BannerStyle();
 
     [Menu("Toasts", "Small transient pop-up messages (e.g. add-to-build feedback)")]
     public ToastSettings Toasts { get; set; } = new ToastSettings();
-
-    [Menu("Build item indicators", "Corner markers on inventory items that are part of your build")]
-    public GearIndicatorSettings GearIndicators { get; set; } = new GearIndicatorSettings();
 
     [Menu("Route editor", "In-overlay panel for editing per-step overrides (drag to reposition, right-edge to resize)")]
     public EditorSettings Editor { get; set; } = new EditorSettings();
@@ -342,6 +554,11 @@ public class ExileCampaignsSettings : ISettings
 
     [Menu("Show optional steps", "Include steps marked (Opt) from the route")]
     public ToggleNode ShowOptional { get; set; } = new ToggleNode(true);
+
+    [Menu("Show league-start steps", "Include league-start chores (crafting recipes, trials). Turn off on a re-run when you don't need them")]
+    public ToggleNode ShowLeagueStart { get; set; } = new ToggleNode(true);
+
+    public WaypointOverlaySettings WaypointOverlay { get; set; } = new WaypointOverlaySettings();
 
     // ---- Path rendering (Radar-backed) ----
     [Menu("Path to next step", "Render a guided path to the current step's objective on the ground / minimap")]
@@ -354,6 +571,11 @@ public class ExileCampaignsSettings : ISettings
     [Menu("Minimap icons", "Authored minimap icons drawn on the large map for the current area")]
     public MinimapIconSettings MinimapIcons { get; set; } = new MinimapIconSettings();
 
+    [Menu("Guidance provider")]
+    public GuidanceProviderSettings GuidanceProvider { get; set; } = new GuidanceProviderSettings();
+
+    [IgnoreMenu] public AutoWalkSettings AutoWalk { get; set; } = new AutoWalkSettings();
+
     // ---- Dev / route authoring ----
     [Menu("Dev overlay", "Minimap overlays for route authoring: room tile names, entity paths, step target marker")]
     public DevSettings Dev { get; set; } = new DevSettings();
@@ -363,6 +585,9 @@ public class ExileCampaignsSettings : ISettings
 
     [Menu("Diagnostics", "Record recent events and export a diagnostic report for bug reports")]
     public DiagnosticsSettings Diagnostics { get; set; } = new DiagnosticsSettings();
+
+    [Menu("Profiler", "In-process Tick/Render section timing + spike log")]
+    public ProfilerSettings Profiler { get; set; } = new ProfilerSettings();
 
     // ---- Hotkeys ----
     [Menu("Sync to character", "Set the tracker to your character's real progress (from quest flags + current area)")]
@@ -377,9 +602,8 @@ public class ExileCampaignsSettings : ISettings
     [Menu("Toggle overlay", "Show/hide the whole overlay")]
     public HotkeyNodeV2 ToggleKey { get; set; } = new HotkeyNodeV2(Keys.None);
 
-    [Menu("Add hovered item to build", "While hovering an item (gear or gem) in-game, press to add it to " +
-        "this character's build at a target level. Level prefills from the item's requirement.")]
-    public HotkeyNodeV2 AddGearKey { get; set; } = new HotkeyNodeV2(Keys.None);
+    [Menu("Add hovered item to build", "Adds the item under the cursor to the selected build set")]
+    public HotkeyNodeV2 AddBuildItemKey { get; set; } = new HotkeyNodeV2(Keys.None);
 
     // ---- Dev ----
     [Menu("Log quest flags (dev)", "Harvesting tool: record each quest flag as it flips true, tagged with " +

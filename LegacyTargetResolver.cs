@@ -10,23 +10,6 @@ using ExileCampaigns.Guide;
 
 namespace ExileCampaigns.Tracking;
 
-// how the interaction completes. drives indicator kind + auto-advance trigger.
-public enum InteractKind
-{
-    Dialog,     // NPC: advance when conversation UI opens
-    ChestOpen,  // chest: advance when opened
-    Proximity,  // quest object/shrine: advance on getting near
-    Kill,       // hostile boss: advance only when it dies, never on proximity
-}
-
-// live entity the step wants the player to interact with, plus how to detect it.
-public sealed class InteractTarget
-{
-    public required Entity Entity { get; init; }
-    public required InteractKind Kind { get; init; }
-    public required string MatchedName { get; init; }
-}
-
 // a Radar room-based objective: a display name joined to a step by a distinctive word, the room-name filters
 // it lives in, and (optional, ordered) the per-sub-objective quest flags that flip as you complete each.
 // EntityPath: when set, the objective is ENTITY-based instead of room-based -- match live entities whose
@@ -39,14 +22,16 @@ public sealed record ObjectiveDef(
     IReadOnlyList<string> ProgressFlags,
     string? EntityPath = null);
 
-// resolves the current step to one grid-space target coord for the path to aim at.
+// poe2-only fallback layer. the ported resolver (StepTargetResolver) handles a step's EXPLICIT guidance
+// children; this one infers a target from the step TEXT plus the authored area-*.json maps, for the ~half of
+// the poe2 route that has no authored Paths[] yet. consulted only after the explicit pass comes back empty.
 // hybrid: live entities first, then authored tile-name fallback via Radar.ClusterTarget. order:
 //   1. kill/arena   -> matching hostile (boss) entity
 //   2. waypoint     -> nearest Waypoint object
 //   3. navigation   -> forward AreaTransition; one unambiguous or authored-disambiguated
 //   4. fallback     -> authored tile-name -> ClusterTarget, nearest the player
 // null when nothing maps (entities not loaded, no Radar). caller retries.
-public sealed class StepTargetResolver
+public sealed class LegacyTargetResolver
 {
     // optional authored map: lowercased step AreaId -> Radar tile-name pattern, for ambiguous zones. empty by default.
     private readonly IReadOnlyDictionary<string, string> _authoredTargets;
@@ -60,7 +45,7 @@ public sealed class StepTargetResolver
     // obelisks load as IngameIcon). resolved against AreaGraphs rooms, since the bridge drops the room filter.
     private readonly IReadOnlyDictionary<string, IReadOnlyList<ObjectiveDef>> _objectives;
 
-    public StepTargetResolver(
+    public LegacyTargetResolver(
         IReadOnlyDictionary<string, string>? authoredTargets = null,
         IReadOnlyDictionary<string, IReadOnlyList<(string Match, string Tile)>>? transitions = null,
         IReadOnlyDictionary<string, IReadOnlyList<ObjectiveDef>>? objectives = null)
