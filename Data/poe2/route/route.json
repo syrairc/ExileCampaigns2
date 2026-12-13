@@ -15396,127 +15396,37 @@
       ]
     },
     {
-      "id": "82770898ef2b425da26fb3b70525738d",
+      "id": "1e9d67aa24d34031b5ad5ce3cb4485eb",
       "act": 5,
       "areaId": "g5_1",
       "areaName": "Oriath Harbour",
-      "text": "Enter Oriath Harbour",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": false,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "EnterArea",
-          "areaTarget": {
-            "value": "g5_1"
-          }
-        }
-      ]
-    },
-    {
-      "id": "629bfa80f9e146798e8b4f166fa886ee",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": false,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "ActivateWaypoint"
-        }
-      ]
-    },
-    {
-      "id": "15c5efcff79f4ee897275f44fbcc9dfa",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Kill The Admiral",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5HarbourCannoneerDefeated not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "97653d76b79e42d29513ca3d2180386b",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Open the Fair Marylene chest",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5HarbourBoatChestUnlocked not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "ca3133b554a543a8884576886cb651ab",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Reach the City Walls, speak to the Hooded One",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag A5HoodedMentorOriathHarbourSeen not in QuestFlag enum, Manual",
-      "optional": false,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "QuestFlag",
-          "flag": {
-            "value": "A5HoodedMentorSiegeOfOriathIntroSeen"
-          }
-        },
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "4f61f6dd8d7e4760ba25b8ce6512ec58",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Free the Stranded Man",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": false,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "QuestFlag",
-          "flag": {
-            "value": "CedrusSeen"
-          }
-        }
-      ]
-    },
-    {
-      "id": "929b59281cb5448e94e85b763770a128",
-      "act": 5,
-      "areaId": "g5_1",
-      "areaName": "Oriath Harbour",
-      "text": "Speak to Cedrus, defeat Odyg the Watch Sergeant",
-      "note": "[proposed 1.0 act 5/6 placeholder] area from quest text order, not verified in game",
+      "text": "Talk to Cedrus",
+      "note": "",
       "optional": false,
       "completeWhen": "All",
       "objectives": [
         {
           "type": "QuestFlag",
           "flag": {
-            "value": "CedrusFreed"
+            "value": "CedrusIntroductionSeen"
           }
-        },
+        }
+      ]
+    },
+    {
+      "id": "261a6cfcd78e5ada6079a65f4fc54521",
+      "act": 5,
+      "areaId": "g5_1",
+      "areaName": "Oriath Harbour",
+      "text": "Kill Odyg, The Watch Sergeant",
+      "note": "",
+      "optional": false,
+      "completeWhen": "Any",
+      "objectives": [
         {
           "type": "QuestFlag",
           "flag": {
-            "value": "TwilightOrderBossBruteSeen"
+            "value": "TwilightOrderBossBruteKilled"
           }
         }
       ]
@@ -15524,10 +15434,10 @@
     {
       "id": "1d26398006194394b6dee5d65377ed91",
       "act": 5,
-      "areaId": "g5_town",
-      "areaName": "The Hideaway",
+      "areaId": "g5_1",
+      "areaName": "Oriath Harbour",
       "text": "Enter the Hideaway",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15545,7 +15455,7 @@
       "areaId": "g5_town",
       "areaName": "The Hideaway",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15560,17 +15470,26 @@
       "areaId": "g5_town",
       "areaName": "The Hideaway",
       "text": "Follow Cedrus, speak to Cedrus and the Hooded One",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Visited-G5_Town not in QuestFlag enum, replaced by EnterArea g5_town; flag CedrusElFirstGreeting not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CedrusIntroductionInterrogationSeen"
+          }
         },
         {
           "type": "QuestFlag",
           "flag": {
-            "value": "CedrusIntroductionTownSeen"
+            "value": "VisitedG5_2"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "SlumsCisternExitSeen"
           }
         }
       ]
@@ -15578,10 +15497,10 @@
     {
       "id": "70006504ccf44410a249318bb6531e11",
       "act": 5,
-      "areaId": "g5_2",
-      "areaName": "Slums of Theopolis",
+      "areaId": "g5_town",
+      "areaName": "The Hideaway",
       "text": "Enter Slums of Theopolis",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15599,22 +15518,25 @@
       "areaId": "g5_2",
       "areaName": "Slums of Theopolis",
       "text": "Kill Ursea, Matron of the Slumborn",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag G5_2MidwifeBossKilled not in QuestFlag enum, Manual",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "G5_2MidwifeBossKilled"
+          }
         }
       ]
     },
     {
       "id": "33cb7830edd249cf9177c165099f8abb",
       "act": 5,
-      "areaId": "g5_3_1",
-      "areaName": "The Cisterns",
+      "areaId": "g5_2",
+      "areaName": "Slums of Theopolis",
       "text": "Enter The Cisterns",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15632,7 +15554,7 @@
       "areaId": "g5_3_1",
       "areaName": "The Cisterns",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15642,32 +15564,31 @@
       ]
     },
     {
-      "id": "ee2eca3d4d044dc08e3e84274b2aaedc",
+      "id": "7bf70e64d49c4960949c31cdbb9e9249",
       "act": 5,
       "areaId": "g5_3_1",
       "areaName": "The Cisterns",
-      "text": "Smugglers' Stashes",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5CisternSmugglersStashesLooted not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
+      "text": "Clear the Waterwheel",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "360e724e14b34790a54d6dd1ea23f011",
-      "act": 5,
-      "areaId": "g5_3_1",
-      "areaName": "The Cisterns",
-      "text": "Kill the Skittering Horror",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5CisternCockroachRareKilled not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "A5WaterWheelRestarted"
+          },
+          "paths": [
+            {
+              "target": {
+                "kind": "Room",
+                "match": {
+                  "value": "Metadata/Terrain/Gallows/Act5/5_3_1/Rooms/Unique/landmark_03.arm"
+                },
+                "matchBy": "Name"
+              }
+            }
+          ]
         }
       ]
     },
@@ -15677,14 +15598,26 @@
       "areaId": "g5_3_1",
       "areaName": "The Cisterns",
       "text": "Defeat the Vermin Lord",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
           "type": "QuestFlag",
           "flag": {
-            "value": "CisternRatKingEngaged"
+            "value": "CisternRatKingDefeated"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "PlazaOfPatronsEntranceSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG5_5"
           }
         }
       ]
@@ -15692,10 +15625,10 @@
     {
       "id": "cd457ca4f1464ff1a156324e5fa12e2e",
       "act": 5,
-      "areaId": "g5_5",
-      "areaName": "Plaza of Patrons",
+      "areaId": "g5_3_1",
+      "areaName": "The Cisterns",
       "text": "Enter Plaza of Patrons",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15713,7 +15646,7 @@
       "areaId": "g5_5",
       "areaName": "Plaza of Patrons",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15723,28 +15656,67 @@
       ]
     },
     {
-      "id": "2162958870f449cba923a84532534fd0",
+      "id": "2e9448c89de3489a9a94d89d7a9f6a8f",
       "act": 5,
       "areaId": "g5_5",
       "areaName": "Plaza of Patrons",
-      "text": "Gallery of Heroes (kill the rare sculptor)",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5PlazaSculptorRareKilled not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
+      "text": "Kill the Profane Colossus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "G5_5FountainBossKilled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "89b2d98ed607408fa06c584c4b83703a",
+      "act": 5,
+      "areaId": "g5_5",
+      "areaName": "Plaza of Patrons",
+      "text": "Summon Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "SummonedCedrusPlazaOfPatrons"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9b644a589878469db86d9dbded711fb9",
+      "act": 5,
+      "areaId": "g5_5",
+      "areaName": "Plaza of Patrons",
+      "text": "Talk to Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5GladiatorArenaQuestIntroduction"
+          }
         }
       ]
     },
     {
       "id": "eddc91eac42c4631ac14052dbdc80119",
       "act": 5,
-      "areaId": "g5_6",
-      "areaName": "The Grand Arena",
+      "areaId": "g5_5",
+      "areaName": "Plaza of Patrons",
       "text": "Enter The Grand Arena",
-      "note": "[proposed 1.0 act 5/6 placeholder] side area, Dear Veronica quest",
-      "optional": true,
+      "note": "side area, Dear Veronica quest",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -15761,8 +15733,8 @@
       "areaId": "g5_6",
       "areaName": "The Grand Arena",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -15776,8 +15748,8 @@
       "areaId": "g5_6",
       "areaName": "The Grand Arena",
       "text": "Kill Thrax, Cyclops of Trarthus",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -15789,27 +15761,48 @@
       ]
     },
     {
-      "id": "b17535673fba477c9bce8150a0898132",
+      "id": "7e077ab11f744986bf0273cfb8597d11",
       "act": 5,
       "areaId": "g5_6",
       "areaName": "The Grand Arena",
-      "text": "Use the Book of Specialisation (Cedrus and Elwynian)",
-      "note": "[proposed 1.0 act 5/6 placeholder] grid label: +1P +2W; flag CyclopsBoss-InterludePart1SkillBookUsed not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
+      "text": "Pick up Veronica (its a sword)",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CyclopsBossDropHeldBefore"
+          }
+        }
+      ]
+    },
+    {
+      "id": "5ab733c14b0c4e3d835671c38b60576b",
+      "act": 5,
+      "areaId": "g5_6",
+      "areaName": "The Grand Arena",
+      "text": "Return to Hideaway",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_town"
+          }
         }
       ]
     },
     {
       "id": "746cc291d7124d2cac119cf6a85d2f67",
       "act": 5,
-      "areaId": "g5_7",
-      "areaName": "Eternal Pantheon",
+      "areaId": "g5_5",
+      "areaName": "Plaza of Patrons",
       "text": "Enter Eternal Pantheon",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15827,7 +15820,7 @@
       "areaId": "g5_7",
       "areaName": "Eternal Pantheon",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15842,12 +15835,15 @@
       "areaId": "g5_7",
       "areaName": "Eternal Pantheon",
       "text": "Ring of Statues puzzle",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5TemplesStatuePuzzleRewardPickedUp not in QuestFlag enum, Manual",
+      "note": "",
       "optional": true,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5TemplesStatuePuzzleRewardPickedUp"
+          }
         }
       ]
     },
@@ -15857,12 +15853,15 @@
       "areaId": "g5_7",
       "areaName": "Eternal Pantheon",
       "text": "Kill Phanos, Last Disciple of Auria",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag G5_7FallenGodBossKilled not in QuestFlag enum, Manual",
+      "note": "",
       "optional": true,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "G5_7FallenGodBossKilled"
+          }
         }
       ]
     },
@@ -15872,22 +15871,37 @@
       "areaId": "g5_7",
       "areaName": "Eternal Pantheon",
       "text": "Find the Temple of Innocence, speak to Innocence",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5PantheonSpeakToInnocence not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "InnocenceEstatesDialogueSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG5_8_1"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "GardensOfCeciliaEntranceSeen"
+          }
         }
       ]
     },
     {
       "id": "367c9ce52e204acba961fa8b142ee18f",
       "act": 5,
-      "areaId": "g5_8_1",
-      "areaName": "The Hallowed Tombs",
+      "areaId": "g5_7",
+      "areaName": "Eternal Pantheon",
       "text": "Enter The Hallowed Tombs",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15905,7 +15919,7 @@
       "areaId": "g5_8_1",
       "areaName": "The Hallowed Tombs",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15917,11 +15931,11 @@
     {
       "id": "a1867ec6df274f2baafe695dff8d8663",
       "act": 5,
-      "areaId": "g5_8_2",
-      "areaName": "Blighted Crypt",
+      "areaId": "g5_8_1",
+      "areaName": "The Hallowed Tombs",
       "text": "Enter Blighted Crypt",
-      "note": "[proposed 1.0 act 5/6 placeholder] side area, The Blighted quest",
-      "optional": true,
+      "note": "side area, The Blighted quest",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -15933,13 +15947,49 @@
       ]
     },
     {
+      "id": "13d4e50bb4cc426b80225bc2f3576591",
+      "act": 5,
+      "areaId": "g5_8_2",
+      "areaName": "Blighted Crypt",
+      "text": "Summon Elwynian",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5SummonElwynianBlightedCrypt"
+          }
+        }
+      ]
+    },
+    {
+      "id": "c8c403f17c1d408688f7fddfb2f52295",
+      "act": 5,
+      "areaId": "g5_8_2",
+      "areaName": "Blighted Crypt",
+      "text": "Talk to Elwynian",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5ElwynianBlightedCryptTalk"
+          }
+        }
+      ]
+    },
+    {
       "id": "e4e8248394e742b0b7b1727d2533511e",
       "act": 5,
       "areaId": "g5_8_2",
       "areaName": "Blighted Crypt",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -15953,22 +16003,61 @@
       "areaId": "g5_8_2",
       "areaName": "Blighted Crypt",
       "text": "Kill the Blighted Revulsion",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5BlightedBossKilled not in QuestFlag enum, Manual",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5BlightedBossKilled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "8a2139d813b946ea8786c4bcfb17ace9",
+      "act": 5,
+      "areaId": "g5_8_2",
+      "areaName": "Blighted Crypt",
+      "text": "Return to Hideaway",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e2e4f057cb2e49a888606020de635d0e",
+      "act": 5,
+      "areaId": "g5_town",
+      "areaName": "The Hideaway",
+      "text": "Waypoint to Hallowed Tombs",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_8_1"
+          }
         }
       ]
     },
     {
       "id": "369e289af6764d0dbfda0d3e6c9681f3",
       "act": 5,
-      "areaId": "g5_9",
-      "areaName": "Gardens of Cecilia",
+      "areaId": "g5_8_1",
+      "areaName": "The Hallowed Tombs",
       "text": "Enter Gardens of Cecilia",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -15986,7 +16075,7 @@
       "areaId": "g5_9",
       "areaName": "Gardens of Cecilia",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16001,22 +16090,25 @@
       "areaId": "g5_9",
       "areaName": "Gardens of Cecilia",
       "text": "Kill Anatolia, the Dawn Artist",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5GardensRareDropTaken not in QuestFlag enum, Manual",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5GardensRareDropTaken"
+          }
         }
       ]
     },
     {
       "id": "09625cc1313347c591389f4f73de4c59",
       "act": 5,
-      "areaId": "g5_10",
-      "areaName": "Fallen Estates",
+      "areaId": "g5_9",
+      "areaName": "Gardens of Cecilia",
       "text": "Enter Fallen Estates",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16034,7 +16126,7 @@
       "areaId": "g5_10",
       "areaName": "Fallen Estates",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16049,8 +16141,8 @@
       "areaId": "g5_10",
       "areaName": "Fallen Estates",
       "text": "Kill the Gemling Commander",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -16062,75 +16154,48 @@
       ]
     },
     {
-      "id": "4bd46131fb4f4479986c7d7cf7b21a6f",
+      "id": "9105b060f7b24f2b879697d7bc397521",
       "act": 5,
-      "areaId": "g5_4",
-      "areaName": "Den of Pleasure",
-      "text": "Enter Den of Pleasure",
-      "note": "[proposed 1.0 act 5/6 placeholder] side area, Pleasure and Pain quest",
-      "optional": true,
-      "completeWhen": "Any",
+      "areaId": "g5_10",
+      "areaName": "Fallen Estates",
+      "text": "Summon Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "EnterArea",
-          "areaTarget": {
-            "value": "g5_4"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CedrusSummonedEstates"
           }
         }
       ]
     },
     {
-      "id": "e3ee7c4873a94916be3bfa7291b4498f",
+      "id": "3bd1756e915b4d73b6cbde0cb204abbd",
       "act": 5,
-      "areaId": "g5_4",
-      "areaName": "Den of Pleasure",
-      "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
-      "completeWhen": "Any",
+      "areaId": "g5_10",
+      "areaName": "Fallen Estates",
+      "text": "Talk to Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "ActivateWaypoint"
-        }
-      ]
-    },
-    {
-      "id": "bc4160de0ef240c298d5c690f39f4ab4",
-      "act": 5,
-      "areaId": "g5_4",
-      "areaName": "Den of Pleasure",
-      "text": "Kill Armando, the Showman",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag G5_4DenOfPleasureBossKilled not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "772cfb31152c4c12930a8fa9ecc75ac3",
-      "act": 5,
-      "areaId": "g5_4",
-      "areaName": "Den of Pleasure",
-      "text": "Use the Book of Specialisation",
-      "note": "[proposed 1.0 act 5/6 placeholder] grid label: +2W; flag DwarvenPipeBoss-InterludePart2SkillBookUsed not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CedrusEstatesTalkSeen"
+          }
         }
       ]
     },
     {
       "id": "3a68a918f42643a4b087d1d6a34d796a",
       "act": 5,
-      "areaId": "g5_11",
-      "areaName": "Estate of the High Templar",
+      "areaId": "g5_10",
+      "areaName": "Fallen Estates",
       "text": "Enter Estate of the High Templar",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16148,7 +16213,7 @@
       "areaId": "g5_11",
       "areaName": "Estate of the High Templar",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16158,23 +16223,137 @@
       ]
     },
     {
-      "id": "942205deedfc4ef5b238f1f4e2a44622",
+      "id": "2c9296e4862842f8939dccaa93f76bf1",
       "act": 5,
       "areaId": "g5_11",
       "areaName": "Estate of the High Templar",
-      "text": "Search for the busts, place them on the plinths",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag DominusBustsHeldOrPlacedTotal1 not in QuestFlag enum, Manual; flag DominusBustsHeldOrPlacedTotal2 not in QuestFlag enum, Manual; flag DominusBustsHeldOrPlacedTotal3 not in QuestFlag enum, Manual; flag DominusEstatesFireplaceSeenWithBusts not in QuestFlag enum, Manual",
+      "text": "Enter Fallen Estates",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_10"
+          }
+        }
+      ]
+    },
+    {
+      "id": "4bd46131fb4f4479986c7d7cf7b21a6f",
+      "act": 5,
+      "areaId": "g5_10",
+      "areaName": "Fallen Estates",
+      "text": "Enter Den of Pleasure",
+      "note": "side area, Pleasure and Pain quest",
+      "optional": false,
+      "completeWhen": "Any",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_4"
+          }
+        }
+      ]
+    },
+    {
+      "id": "e3ee7c4873a94916be3bfa7291b4498f",
+      "act": 5,
+      "areaId": "g5_4",
+      "areaName": "Den of Pleasure",
+      "text": "Unlock Waypoint",
+      "note": "",
+      "optional": false,
+      "completeWhen": "Any",
+      "objectives": [
+        {
+          "type": "ActivateWaypoint"
+        }
+      ]
+    },
+    {
+      "id": "bc4160de0ef240c298d5c690f39f4ab4",
+      "act": 5,
+      "areaId": "g5_4",
+      "areaName": "Den of Pleasure",
+      "text": "Kill Armando, the Showman",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
           "type": "QuestFlag",
           "flag": {
-            "value": "ElwynianOnSecretPassageSeen"
+            "value": "G5_4DenOfPleasureBossKilled"
+          }
+        }
+      ]
+    },
+    {
+      "id": "ff91163e5e084eb6a337e845976f822b",
+      "act": 5,
+      "areaId": "g5_4",
+      "areaName": "Den of Pleasure",
+      "text": "Return to Hideaway",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "9e86481f1720414cba1bfa81323e79be",
+      "act": 5,
+      "areaId": "g5_town",
+      "areaName": "The Hideaway",
+      "text": "Waypoint to Estate of the High Templar",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "EnterArea",
+          "areaTarget": {
+            "value": "g5_11"
+          }
+        }
+      ]
+    },
+    {
+      "id": "942205deedfc4ef5b238f1f4e2a44622",
+      "act": 5,
+      "areaId": "g5_11",
+      "areaName": "Estate of the High Templar",
+      "text": "Search for the busts, place them on the plinths",
+      "note": "",
+      "optional": false,
+      "completeWhen": "Any",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "DominusEstateGemlingEngaged"
           }
         },
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "DominusEstateGemlingDefeated"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG5_12"
+          }
         }
       ]
     },
@@ -16184,22 +16363,25 @@
       "areaId": "g5_11",
       "areaName": "Estate of the High Templar",
       "text": "Kill Siro, the Tortured Beast",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5GemlingMinibossKilled not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5GemlingMinibossKilled"
+          }
         }
       ]
     },
     {
       "id": "60dcb10f9e04459ea3117301c196e25a",
       "act": 5,
-      "areaId": "g5_12",
-      "areaName": "The Undercroft",
+      "areaId": "g5_11",
+      "areaName": "Estate of the High Templar",
       "text": "Enter The Undercroft",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16217,7 +16399,7 @@
       "areaId": "g5_12",
       "areaName": "The Undercroft",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16227,27 +16409,12 @@
       ]
     },
     {
-      "id": "ff86fc26be4e46d185b0d9d120fba400",
+      "id": "0a70093002a14c48b74fea88dd1d4629",
       "act": 5,
       "areaId": "g5_12",
       "areaName": "The Undercroft",
-      "text": "Smuggler's Stash",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5UndercroftSmugglersStashLooted not in QuestFlag enum, Manual",
-      "optional": true,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "0a70093002a14c48b74fea88dd1d4629",
-      "act": 5,
-      "areaId": "g5_13",
-      "areaName": "Cradle of the Nine",
       "text": "Enter Cradle of the Nine",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16260,12 +16427,48 @@
       ]
     },
     {
+      "id": "eca68baa3fa186744b17920ade43f040",
+      "act": 5,
+      "areaId": "g5_13",
+      "areaName": "Cradle of the Nine",
+      "text": "Summon Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "SummonedCedrusCradleOfTheNine"
+          }
+        }
+      ]
+    },
+    {
+      "id": "fdd0599cb42f64295a5bd021e3caee5e",
+      "act": 5,
+      "areaId": "g5_13",
+      "areaName": "Cradle of the Nine",
+      "text": "Talk to Cedrus",
+      "note": "",
+      "optional": false,
+      "completeWhen": "All",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CedrusOnTheCradleSeen"
+          }
+        }
+      ]
+    },
+    {
       "id": "7728bee2788841d1b2a1705b253d7747",
       "act": 5,
       "areaId": "g5_13",
       "areaName": "Cradle of the Nine",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16280,12 +16483,27 @@
       "areaId": "g5_13",
       "areaName": "Cradle of the Nine",
       "text": "Choosing ceremony, speak to Cedrus",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5CradleFoundCeremony not in QuestFlag enum, Manual; flag SummonedCedrusCradleOfTheNine not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleWitnessCeremony"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CradleEssieSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleSarcophagusSeen"
+          }
         }
       ]
     },
@@ -16295,12 +16513,15 @@
       "areaId": "g5_13",
       "areaName": "Cradle of the Nine",
       "text": "Pick up and use the Twilight Doctrine",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5CradleLibraryScrollUsed not in QuestFlag enum, Manual",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleLibraryScrollUsed"
+          }
         }
       ]
     },
@@ -16310,12 +16531,27 @@
       "areaId": "g5_13",
       "areaName": "Cradle of the Nine",
       "text": "Speak to Essie, defeat Paulius, Protector of the Nine",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag CradleEssieSeen not in QuestFlag enum, Manual; flag Act5CradleBossKilled not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleSarcophagusSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "CradleOfTheNineBossDefeatedJustNow"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleSarcophagusInteracted"
+          }
         }
       ]
     },
@@ -16325,22 +16561,37 @@
       "areaId": "g5_13",
       "areaName": "Cradle of the Nine",
       "text": "Investigate the Sarcophagus, witness the Transference",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag CradleOfTheNineBossDefeatedJustNow not in QuestFlag enum, Manual; flag Act5CradleInnocenceTalkSeen not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "TransferencePartiallyComplete1"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleTransferSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5CradleSequenceComplete"
+          }
         }
       ]
     },
     {
       "id": "ad9faad83fcd4e2fbd60f3f24084f098",
       "act": 5,
-      "areaId": "g5_14",
-      "areaName": "The Procession Hall",
+      "areaId": "g5_13",
+      "areaName": "Cradle of the Nine",
       "text": "Enter The Procession Hall",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16358,7 +16609,7 @@
       "areaId": "g5_14",
       "areaName": "The Procession Hall",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16373,22 +16624,37 @@
       "areaId": "g5_14",
       "areaName": "The Procession Hall",
       "text": "Defeat Nero, Pontifex of Utopia",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag ProcessionBossSeen not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "ProcessionBossDefeated"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "NobleTerracesEntranceSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG5_15"
+          }
         }
       ]
     },
     {
       "id": "d576773f445b4bfbb42f4208acf187c9",
       "act": 5,
-      "areaId": "g5_15",
-      "areaName": "Noble Terraces",
+      "areaId": "g5_14",
+      "areaName": "The Procession Hall",
       "text": "Enter Noble Terraces",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16406,7 +16672,7 @@
       "areaId": "g5_15",
       "areaName": "Noble Terraces",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16421,12 +16687,15 @@
       "areaId": "g5_15",
       "areaName": "Noble Terraces",
       "text": "Kill Magnus, Gavel of the Saviour",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag NobleTerracesBossDefeated not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "NobleTerracesBossDefeated"
+          }
         }
       ]
     },
@@ -16436,22 +16705,37 @@
       "areaId": "g5_15",
       "areaName": "Noble Terraces",
       "text": "Find and use the lever to open the Sea Gate",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag NobleTerracesBossDefeatedJustNow not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5SeaGateOpened"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG5_16"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "A5HoodedMentorOnFacingBeastSeen"
+          }
         }
       ]
     },
     {
       "id": "d4726e6510e54f60b2538adbef507911",
       "act": 5,
-      "areaId": "g5_16",
-      "areaName": "Square of the Saviour",
+      "areaId": "g5_15",
+      "areaName": "Noble Terraces",
       "text": "Enter Square of the Saviour",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16469,7 +16753,7 @@
       "areaId": "g5_16",
       "areaName": "Square of the Saviour",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16484,12 +16768,27 @@
       "areaId": "g5_16",
       "areaName": "Square of the Saviour",
       "text": "Speak to the Hooded One, reach the Beast",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag A5HoodedMentorOnFacingBeastSeen not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "LumeriusBossSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5BossDefeatedJustNow"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6Town"
+          }
         }
       ]
     },
@@ -16499,12 +16798,21 @@
       "areaId": "g5_16",
       "areaName": "Square of the Saviour",
       "text": "Defeat Lumerius, the Saviour",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag LumeriusBossSeen not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act5BossDefeatedJustNow"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6Town"
+          }
         }
       ]
     },
@@ -16514,22 +16822,25 @@
       "areaId": "g5_16",
       "areaName": "Square of the Saviour",
       "text": "Witness Oriana and the Beast",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act5BossDefeatedJustNow not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6Town"
+          }
         }
       ]
     },
     {
       "id": "b998b66e568e48bbac5d2ea4f56d44c1",
       "act": 6,
-      "areaId": "g6_town",
-      "areaName": "All That Remains",
+      "areaId": "g5_16",
+      "areaName": "Square of the Saviour",
       "text": "Enter All That Remains",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16547,7 +16858,7 @@
       "areaId": "g6_town",
       "areaName": "All That Remains",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16562,14 +16873,26 @@
       "areaId": "g6_town",
       "areaName": "All That Remains",
       "text": "Speak to the Hooded One",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Visited-G6_Town not in QuestFlag enum, replaced by EnterArea g6_town",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "EnterArea",
-          "areaTarget": {
-            "value": "g6_town"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "HoodedMentorA6NexusSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6_1"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act6HoodedMentorSummonedPathOfExile"
           }
         }
       ]
@@ -16577,10 +16900,10 @@
     {
       "id": "d794d76e6cb646f29de304a4b1c36f1a",
       "act": 6,
-      "areaId": "g6_1",
-      "areaName": "Corrupted Expanse",
+      "areaId": "g6_town",
+      "areaName": "All That Remains",
       "text": "Enter the Corrupted Expanse",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16598,7 +16921,7 @@
       "areaId": "g6_1",
       "areaName": "Corrupted Expanse",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16610,10 +16933,10 @@
     {
       "id": "82bd19822bed417c887788cb6c61287e",
       "act": 6,
-      "areaId": "g6_2",
-      "areaName": "Asala's Dream",
+      "areaId": "g6_1",
+      "areaName": "Corrupted Expanse",
       "text": "Enter Asala's Dream",
-      "note": "[proposed 1.0 act 5/6 placeholder] one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
+      "note": "one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16631,8 +16954,8 @@
       "areaId": "g6_2",
       "areaName": "Asala's Dream",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -16646,12 +16969,21 @@
       "areaId": "g6_2",
       "areaName": "Asala's Dream",
       "text": "Defeat the nightmare boss, open the Cocoon",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag AsalasNightmareBossKilled not in QuestFlag enum, Manual; flag AsalasNightmareBossKilledJustNow not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "AsalasNightmareRescued"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "AsalasNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
@@ -16661,22 +16993,25 @@
       "areaId": "g6_2",
       "areaName": "Asala's Dream",
       "text": "Speak to the freed ally",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag AsalasNightmareRescued not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "AsalasNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
     {
       "id": "fb4fb1d44c7e4b719dc85eded92f3038",
       "act": 6,
-      "areaId": "g6_3",
-      "areaName": "Doryani's Dream",
+      "areaId": "g6_1",
+      "areaName": "Corrupted Expanse",
       "text": "Enter Doryani's Dream",
-      "note": "[proposed 1.0 act 5/6 placeholder] one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
+      "note": "one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16694,8 +17029,8 @@
       "areaId": "g6_3",
       "areaName": "Doryani's Dream",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -16709,12 +17044,21 @@
       "areaId": "g6_3",
       "areaName": "Doryani's Dream",
       "text": "Defeat the nightmare boss, open the Cocoon",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag DoryaniNightmareBossKilled not in QuestFlag enum, Manual; flag DoryaniNightmareBossKilledJustNow not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "DoryaniRedRealmRescued"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "DoryaniNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
@@ -16724,22 +17068,25 @@
       "areaId": "g6_3",
       "areaName": "Doryani's Dream",
       "text": "Speak to the freed ally",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag DoryaniRedRealmRescued not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "DoryaniNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
     {
       "id": "97f8371bf8ea402eac32dd291d02ae5b",
       "act": 6,
-      "areaId": "g6_4",
-      "areaName": "Tavakai's Dream",
+      "areaId": "g6_1",
+      "areaName": "Corrupted Expanse",
       "text": "Enter Tavakai's Dream",
-      "note": "[proposed 1.0 act 5/6 placeholder] one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
+      "note": "one of three dreams, any order; Radar targets G6_1 exit_2/3/4",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16757,8 +17104,8 @@
       "areaId": "g6_4",
       "areaName": "Tavakai's Dream",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
-      "optional": true,
+      "note": "",
+      "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
@@ -16772,12 +17119,21 @@
       "areaId": "g6_4",
       "areaName": "Tavakai's Dream",
       "text": "Defeat the nightmare boss, open the Cocoon",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag TavakaiNightmareBossKilled not in QuestFlag enum, Manual; flag TavakaiNightmareBossKilledJustNow not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "TavakaiNightmareRescued"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "TavakaiNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
@@ -16787,12 +17143,15 @@
       "areaId": "g6_4",
       "areaName": "Tavakai's Dream",
       "text": "Speak to the freed ally",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag TavakaiNightmareRescued not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "TavakaiNightmareAwokenTalkSeen"
+          }
         }
       ]
     },
@@ -16802,22 +17161,37 @@
       "areaId": "g6_town",
       "areaName": "All That Remains",
       "text": "Return to the Hooded One",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag A6NightmareNPCsRescued not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "A6CorruptedExpanseHoodedMentorOpenOrianasDreamSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act6OrianasDreamGrowthDestroyed"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6_5"
+          }
         }
       ]
     },
     {
       "id": "217312db62484c9c97994cd7489c6e58",
       "act": 6,
-      "areaId": "g6_5",
-      "areaName": "Oriana's Dream",
+      "areaId": "g6_1",
+      "areaName": "Corrupted Expanse",
       "text": "Enter Oriana's Dream",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16835,7 +17209,7 @@
       "areaId": "g6_5",
       "areaName": "Oriana's Dream",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16850,22 +17224,25 @@
       "areaId": "g6_5",
       "areaName": "Oriana's Dream",
       "text": "Defeat Oriana, the Fractured",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act6OrianaBossDefeated not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "Act6OrianaBossDefeated"
+          }
         }
       ]
     },
     {
       "id": "e2f18534e81c4fbaa41c7856b71a5679",
       "act": 6,
-      "areaId": "g6_6_1",
-      "areaName": "Domain of the Beast",
+      "areaId": "g6_5",
+      "areaName": "Oriana's Dream",
       "text": "Enter the Domain of the Beast",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16883,7 +17260,7 @@
       "areaId": "g6_6_1",
       "areaName": "Domain of the Beast",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16895,10 +17272,10 @@
     {
       "id": "e648d142ede74b2885b14089e1bdaea0",
       "act": 6,
-      "areaId": "g6_6_2",
-      "areaName": "Nexus of Nightmare",
+      "areaId": "g6_6_1",
+      "areaName": "Domain of the Beast",
       "text": "Enter the Nexus of Nightmare",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16916,7 +17293,7 @@
       "areaId": "g6_6_2",
       "areaName": "Nexus of Nightmare",
       "text": "Unlock Waypoint",
-      "note": "[proposed 1.0 act 5/6 placeholder]",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
@@ -16931,12 +17308,16 @@
       "areaId": "g6_6_2",
       "areaName": "Nexus of Nightmare",
       "text": "Defeat the Beast",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag TheBeastPhase1 not in QuestFlag enum, Manual; flag Act6BeastBossSeen not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
-      "completeWhen": "Any",
+      "completeWhen": "All",
       "objectives": [
         {
-          "type": "Manual"
+          "type": "QuestFlag",
+          "flag": {
+            "value": "^BeastKilled$",
+            "regex": true
+          }
         }
       ]
     },
@@ -16946,32 +17327,44 @@
       "areaId": "g6_6_2",
       "areaName": "Nexus of Nightmare",
       "text": "Witness the Hooded One, speak to Doryani",
-      "note": "[proposed 1.0 act 5/6 placeholder]flag Act6BeastKilledJustNow not in QuestFlag enum, Manual; flag A6BeastMovedToBeach not in QuestFlag enum, Manual",
+      "note": "",
       "optional": false,
       "completeWhen": "Any",
       "objectives": [
-        {
-          "type": "Manual"
-        }
-      ]
-    },
-    {
-      "id": "9019a766e537493f84ef0cc85e84155c",
-      "act": 6,
-      "areaId": "g_endgame_town",
-      "areaName": "g_endgame_town",
-      "text": "Enter the Ziggurat Refuge",
-      "note": "[proposed 1.0 act 5/6 placeholder] area is not a campaign area in the catalog; same id style as the existing act 9 steps; flag A6DoryaniEnterEndgameTownSeen not in QuestFlag enum, Manual; flag Beast_Killed not in QuestFlag enum, Manual",
-      "optional": false,
-      "completeWhen": "Any",
-      "objectives": [
-        {
-          "type": "Manual"
-        },
         {
           "type": "QuestFlag",
           "flag": {
             "value": "DoryaniGoToZigguratEndgameSeen"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedGEndgameTown"
+          }
+        },
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "VisitedG6Town"
+          }
+        }
+      ]
+    },
+    {
+      "id": "1f9f1ddbfee55e7073c693d1bbeeb005",
+      "act": 6,
+      "areaId": "g6_6_2",
+      "areaName": "Nexus of Nightmare",
+      "text": "Enter the Ziggurat Refuge",
+      "note": "area is not a campaign area in the catalog; same id style as the existing act 9 steps",
+      "optional": false,
+      "completeWhen": "Any",
+      "objectives": [
+        {
+          "type": "QuestFlag",
+          "flag": {
+            "value": "EnteredZigguratEntrance"
           }
         }
       ]
